@@ -1,0 +1,55 @@
+.toast {
+  position: fixed;
+  left: var(--space-4);
+  bottom: var(--space-4);
+  z-index: 300;
+  max-width: 380px;
+  border: 1px solid var(--accent-dark);
+  background-color: var(--bg-workspace);
+  color: var(--ink-primary);
+  display: flex;
+  align-items: stretch;
+}
+
+.alert {
+  background-color: var(--bg-ribbon);
+}
+
+.content {
+  padding: 10px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.code {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+}
+
+.message {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.dismissButton {
+  padding: 0 12px;
+  border: 0;
+  border-left: 1px solid var(--border-strong);
+  background-color: var(--bg-surface);
+  color: var(--ink-primary);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.dismissButton:hover {
+  background-color: var(--accent-dark);
+  color: var(--ink-inverse);
+}

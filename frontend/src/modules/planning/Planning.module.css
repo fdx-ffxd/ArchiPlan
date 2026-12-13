@@ -1,0 +1,325 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.fieldWrap {
+  min-width: 240px;
+}
+
+.versionWrap {
+  min-width: 180px;
+}
+
+.badgeAnchor {
+  display: flex;
+  align-items: center;
+  height: var(--control-height-md);
+}
+
+.calendarBar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding: var(--space-3) var(--space-4);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-light);
+}
+
+.calendarGroup {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--space-3);
+}
+
+.dateFieldWrap {
+  min-width: 160px;
+}
+
+.curveControls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--space-4);
+}
+
+.actionsRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  align-items: center;
+}
+
+.kpiGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--space-4);
+}
+
+.errorBox {
+  border: 1px solid var(--accent-dark);
+  border-left: 3px solid var(--accent-dark);
+  background: var(--bg-surface);
+  padding: var(--space-3) var(--space-4);
+  font-size: var(--text-sm);
+  color: var(--ink-primary);
+}
+
+.emptyState {
+  border: 1px dashed var(--border-strong);
+  background: var(--bg-surface);
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-4);
+}
+
+.emptyText {
+  margin: 0;
+  font-size: var(--text-sm);
+  color: var(--ink-secondary);
+}
+
+.svgScroll {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--border-light);
+  background: var(--bg-workspace);
+}
+
+.ganttSvg {
+  display: block;
+  background: var(--bg-workspace);
+  font-family: var(--font-mono);
+}
+
+.curveSvg {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: var(--bg-workspace);
+  font-family: var(--font-mono);
+}
+
+.taskTableWrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--border-light);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--text-xs);
+  background: var(--bg-workspace);
+}
+
+.table th {
+  text-align: left;
+  padding: var(--space-2) var(--space-2);
+  border-bottom: 2px solid var(--accent-dark);
+  border-right: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ink-secondary);
+  white-space: nowrap;
+}
+
+.table td {
+  padding: var(--space-2) var(--space-2);
+  border-bottom: 1px solid var(--border-subtle);
+  border-right: 1px solid var(--border-subtle);
+  color: var(--ink-primary);
+  vertical-align: middle;
+}
+
+.table th:last-child,
+.table td:last-child {
+  border-right: 0;
+  padding-right: 14px;
+}
+
+.table tfoot td {
+  border-top: 2px solid var(--accent-dark);
+  background: var(--bg-surface);
+  font-weight: 600;
+}
+
+.summaryRow {
+  background: var(--bg-surface);
+}
+
+.childRow {
+  background: var(--bg-workspace);
+}
+
+.summaryNameWrap {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.summaryNameText {
+  font-weight: 600;
+}
+
+.childNameWrap {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding-left: var(--space-5);
+}
+
+.inlineMeta {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.floatCell {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-2);
+}
+
+.numCell {
+  text-align: right;
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.codeCell {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.legendRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  margin-top: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--border-light);
+  background: var(--bg-surface);
+  font-size: var(--text-xs);
+  color: var(--ink-primary);
+}
+
+.legendItem {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.modalBodyStack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.crewPanel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-light);
+}
+
+.crewHeaderRow {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--space-3);
+}
+
+.panelCaption {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ink-primary);
+}
+
+.monoMeta {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--ink-primary);
+  margin-top: var(--space-1);
+}
+
+.subMeta {
+  font-size: var(--text-xs);
+  color: var(--ink-secondary);
+  margin-top: var(--space-1);
+}
+
+.previewStrip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: var(--space-3);
+  padding: var(--space-3);
+  background: var(--bg-workspace);
+  border: 1px solid var(--border-light);
+}
+
+.previewMetric {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.previewLabel {
+  font-size: 11px;
+  color: var(--ink-secondary);
+}
+
+.previewValue {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+
+.alertRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.depBuilderGrid {
+  display: grid;
+  grid-template-columns: minmax(200px, 2fr) minmax(150px, 1fr) minmax(110px, 0.8fr) auto;
+  align-items: end;
+  gap: var(--space-3);
+}
+
+.depAddBtnWrap {
+  display: flex;
+  align-items: flex-end;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: end;
+  gap: var(--space-3) var(--space-4);
+}
+
+.formFull {
+  grid-column: 1 / -1;
+}

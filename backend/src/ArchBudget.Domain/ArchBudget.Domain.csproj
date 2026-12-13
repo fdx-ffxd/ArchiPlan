@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>ArchBudget.Domain</RootNamespace>
+    <AssemblyName>ArchBudget.Domain</AssemblyName>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,40 @@
+:root {
+  /* Pure grayscale architectural palette */
+  --bg-workspace: #ffffff;
+  --bg-surface: #f7f7f7;
+  --bg-ribbon: #efefef;
+  --border-light: #d8d8d8;
+  --border-control: #bdbdbd;
+  --border-strong: #666666;
+  --ink-primary: #111111;
+  --ink-secondary: #555555;
+  --ink-tertiary: #777777;
+  --ink-placeholder: #888888;
+  --accent-dark: #111111;
+  --ink-inverse: #ffffff;
+
+  /* Swiss technical typography */
+  --font-sans: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+
+  --text-xs: 11px;
+  --text-sm: 13px;
+  --text-md: 14px;
+  --text-lg: 16px;
+  --text-2xl: 22px;
+  --text-kpi: 24px;
+
+  /* Strict 4px spatial rhythm */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* Unified control heights */
+  --control-height-sm: 30px;
+  --control-height-md: 36px;
+  --control-height-lg: 42px;
+}

@@ -1,0 +1,1848 @@
+{
+  "schemaVersion": "3.0-catalog-scheduling",
+  "includesPrices": false,
+  "template": {
+    "code": "METAL",
+    "name": "Obra Metálica / Steel Framing",
+    "description": "Catálogo estructural y de tiempos normalizados (14 rubros, 20 subrubros, 69 ítems) con rendimientos Oficial/Ayudante (jornada 8 h), cuadrilla recomendada, tiempos técnicos de espera y 23 reglas de precedencia constructiva (METAL), sin precios base."
+  },
+  "chapters": [
+    {
+      "code": "R01",
+      "name": "TRABAJOS PRELIMINARES Y REPLANTEO DE PRECISIÓN",
+      "sortOrder": 1,
+      "subChapters": [
+        {
+          "code": "R01.01",
+          "name": "Preliminares y Obrador",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R01.01.001",
+              "name": "Limpieza y nivelación inicial del terreno",
+              "unitOfMeasure": "m2",
+              "laborTrade": "LIMPIEZA_VARIOS",
+              "crewComposition": "2 Ayudantes",
+              "standardLaborHoursPerUnit": 0.15,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Retiro de maleza y capa vegetal; verificar accesibilidad para descarga de perfiles largos.",
+              "requiredEquipmentNotes": "Desmalezadora, herramientas manuales, contenedor",
+              "officialHoursPerUnit": 0.0,
+              "helperHoursPerUnit": 0.15,
+              "defaultOfficials": 0,
+              "defaultHelpers": 2,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R01.01.002",
+              "name": "Obrador, acopio cubierto de perfiles y servicios provisorios",
+              "unitOfMeasure": "m2",
+              "laborTrade": "STEEL_FRAMING",
+              "crewComposition": "1 Oficial + 1 Ayudante",
+              "standardLaborHoursPerUnit": 2.8,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Requiere estiba sobre tacos fuera del contacto con suelo húmedo y resguardo de placas.",
+              "requiredEquipmentNotes": "Tarimas de acopio, lonas impermeables, tablero provisorio",
+              "officialHoursPerUnit": 1.4,
+              "helperHoursPerUnit": 1.4,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R01.01.003",
+              "name": "Cerco perimetral y cartel reglamentario de obra",
+              "unitOfMeasure": "m",
+              "laborTrade": "ESTRUCTURA_METALICA",
+              "crewComposition": "1 Oficial + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.75,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Posteado firme y portón de acceso para camión con grúa/pluma.",
+              "requiredEquipmentNotes": "Hoyadora, nivel, atornilladora",
+              "officialHoursPerUnit": 0.375,
+              "helperHoursPerUnit": 0.375,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R01.01.004",
+              "name": "Replanteo milimétrico de ejes, escuadras y niveles",
+              "unitOfMeasure": "m2",
+              "laborTrade": "STEEL_FRAMING",
+              "crewComposition": "1 Oficial Especializado + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.3,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Tolerancia máxima ±2 mm en diagonales y nivelación de platea para montaje de paneles.",
+              "requiredEquipmentNotes": "Estación total / nivel láser rotativo, cinta metálica",
+              "officialHoursPerUnit": 0.15,
+              "helperHoursPerUnit": 0.15,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R02",
+      "name": "MOVIMIENTO DE SUELOS Y FUNDACIONES PARA OBRA METÁLICA",
+      "sortOrder": 2,
+      "subChapters": [
+        {
+          "code": "R02.01",
+          "name": "Preparación de Suelo y Base",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R02.01.001",
+              "name": "Desmonte y excavación de caja para platea (a máquina)",
+              "unitOfMeasure": "m3",
+              "laborTrade": "MOVIMIENTO_SUELOS",
+              "crewComposition": "1 Maquinista + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.35,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Condicionado por acceso de minicargadora y retiro de excedente.",
+              "requiredEquipmentNotes": "Minicargadora, camión volcador",
+              "officialHoursPerUnit": 0.1575,
+              "helperHoursPerUnit": 0.1925,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R02.01.002",
+              "name": "Sub-base de tosca/suelo seleccionado compactado por capas",
+              "unitOfMeasure": "m3",
+              "laborTrade": "MOVIMIENTO_SUELOS",
+              "crewComposition": "1 Maquinista + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.95,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Compactación mecánica en capas de 20 cm con verificación de densidad.",
+              "requiredEquipmentNotes": "Vibrocompactador, rodillo, nivel láser",
+              "officialHoursPerUnit": 0.4275,
+              "helperHoursPerUnit": 0.5225,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            }
+          ]
+        },
+        {
+          "code": "R02.02",
+          "name": "Fundaciones de H°A° y Anclajes",
+          "sortOrder": 2,
+          "items": [
+            {
+              "code": "R02.02.001",
+              "name": "Platea de fundación de H°A° con vigas perimetrales y film polietileno",
+              "unitOfMeasure": "m3",
+              "laborTrade": "HORMIGON_ARMADO",
+              "crewComposition": "1 Oficial Armador + 1 Oficial Albañil + 2 Ayudantes",
+              "standardLaborHoursPerUnit": 8.5,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Exige planicidad fina en bordes de apoyo de soleras PGU para evitar suplementos.",
+              "requiredEquipmentNotes": "Mixer/bomba H°, regla vibratoria, nivel láser",
+              "officialHoursPerUnit": 4.25,
+              "helperHoursPerUnit": 4.25,
+              "defaultOfficials": 2,
+              "defaultHelpers": 2,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 7,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": [
+                {
+                  "predecessorItemCode": "R02.01.002",
+                  "dependencyType": "FS",
+                  "lagDays": 0
+                }
+              ]
+            },
+            {
+              "code": "R02.02.002",
+              "name": "Bases aisladas y dados de H°A° para columnas metálicas",
+              "unitOfMeasure": "m3",
+              "laborTrade": "HORMIGON_ARMADO",
+              "crewComposition": "1 Oficial Armador + 1 Oficial Carpintero + 2 Ayudantes",
+              "standardLaborHoursPerUnit": 10.5,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Plantilla rígida obligatoria para posicionamiento exacto de pernos de anclaje.",
+              "requiredEquipmentNotes": "Plantillas metálicas, vibrador, nivel óptico",
+              "officialHoursPerUnit": 5.25,
+              "helperHoursPerUnit": 5.25,
+              "defaultOfficials": 2,
+              "defaultHelpers": 2,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 7,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": [
+                {
+                  "predecessorItemCode": "R02.01.002",
+                  "dependencyType": "FS",
+                  "lagDays": 0
+                }
+              ]
+            },
+            {
+              "code": "R02.02.003",
+              "name": "Inserción de anclajes químicos / mecánicos y placas base niveladas",
+              "unitOfMeasure": "u",
+              "laborTrade": "ESTRUCTURA_METALICA",
+              "crewComposition": "1 Oficial Especializado + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.65,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Perforación con aspiración de polvo, resina epoxi/viniléster y torqueo controlado.",
+              "requiredEquipmentNotes": "Rotomartillo SDS, soplador/aspiradora, llave torquimétrica",
+              "officialHoursPerUnit": 0.325,
+              "helperHoursPerUnit": 0.325,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 2,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": [
+                {
+                  "predecessorItemCode": "R02.01.002",
+                  "dependencyType": "FS",
+                  "lagDays": 0
+                },
+                {
+                  "predecessorItemCode": "R02.02.001",
+                  "dependencyType": "FS",
+                  "lagDays": 7
+                }
+              ]
+            },
+            {
+              "code": "R02.02.004",
+              "name": "Mortero cementicio sin retracción (grouting) bajo placas base",
+              "unitOfMeasure": "u",
+              "laborTrade": "HORMIGON_ARMADO",
+              "crewComposition": "1 Oficial + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.45,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Colado fluido continuo asegurando 100 % de apoyo bajo placa base.",
+              "requiredEquipmentNotes": "Mezcladora de baja revolución, moldes perimetrales",
+              "officialHoursPerUnit": 0.225,
+              "helperHoursPerUnit": 0.225,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 2,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": [
+                {
+                  "predecessorItemCode": "R02.01.002",
+                  "dependencyType": "FS",
+                  "lagDays": 0
+                },
+                {
+                  "predecessorItemCode": "R02.02.003",
+                  "dependencyType": "FS",
+                  "lagDays": 1
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R03",
+      "name": "ESTRUCTURA METÁLICA PESADA (PERFILERÍA LAMINADA Y CONFORMADA)",
+      "sortOrder": 3,
+      "subChapters": [
+        {
+          "code": "R03.01",
+          "name": "Columnas, Vigas y Reticulados",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R03.01.001",
+              "name": "Columnas metálicas en perfiles laminados IPN / UPN / W / tubos estructurales",
+              "unitOfMeasure": "kg",
+              "laborTrade": "ESTRUCTURA_METALICA",
+              "crewComposition": "1 Oficial Herrero Soldador + 1 Medio Oficial + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.055,
+              "laborConditioningFactor": 1.15,
+              "laborConditioningNotes": "Corte, armado en taller, soldadura calificada e izaje con control de aplome.",
+              "requiredEquipmentNotes": "Soldadora MIG/TIG, grúa/hidrogrúa, andamios, arnés",
+              "officialHoursPerUnit": 0.036667,
+              "helperHoursPerUnit": 0.018333,
+              "defaultOfficials": 2,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R03.01.002",
+              "name": "Vigas principales y secundarias de perfil laminado o reticulado",
+              "unitOfMeasure": "kg",
+              "laborTrade": "ESTRUCTURA_METALICA",
+              "crewComposition": "1 Oficial Herrero Soldador + 1 Medio Oficial + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.06,
+              "laborConditioningFactor": 1.2,
+              "laborConditioningNotes": "Montaje en altura; requiere izaje asistido y verificación de contraflechas.",
+              "requiredEquipmentNotes": "Hidrogrúa, plataforma elevadora, llave de impacto, soldadora",
+              "officialHoursPerUnit": 0.04,
+              "helperHoursPerUnit": 0.02,
+              "defaultOfficials": 2,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": [
+                {
+                  "predecessorItemCode": "R03.01.001",
+                  "dependencyType": "FS",
+                  "lagDays": 0
+                }
+              ]
+            },
+            {
+              "code": "R03.01.003",
+              "name": "Cabriadas y cerchas metálicas de perfiles C conformados o reticuladas",
+              "unitOfMeasure": "kg",
+              "laborTrade": "ESTRUCTURA_METALICA",
+              "crewComposition": "1 Oficial Herrero Soldador + 1 Medio Oficial",
+              "standardLaborHoursPerUnit": 0.065,
+              "laborConditioningFactor": 1.2,
+              "laborConditioningNotes": "Armado sobre mesa de plantilla en taller y montaje en altura con arriostramiento provisorio.",
+              "requiredEquipmentNotes": "Mesa de armado, soldadora, pluma/grúa, línea de vida",
+              "officialHoursPerUnit": 0.0325,
+              "helperHoursPerUnit": 0.0325,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": [
+                {
+                  "predecessorItemCode": "R03.01.002",
+                  "dependencyType": "FS",
+                  "lagDays": 0
+                }
+              ]
+            },
+            {
+              "code": "R03.01.004",
+              "name": "Correas de techo y pared en perfiles C galvanizados o negros",
+              "unitOfMeasure": "kg",
+              "laborTrade": "ESTRUCTURA_METALICA",
+              "crewComposition": "1 Oficial Montador + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.04,
+              "laborConditioningFactor": 1.15,
+              "laborConditioningNotes": "Trabajo en altura con alineación por hilo y fijaciones normalizadas.",
+              "requiredEquipmentNotes": "Atornilladora de impacto, andamios, arnés",
+              "officialHoursPerUnit": 0.02,
+              "helperHoursPerUnit": 0.02,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": [
+                {
+                  "predecessorItemCode": "R03.01.003",
+                  "dependencyType": "FS",
+                  "lagDays": 0
+                }
+              ]
+            },
+            {
+              "code": "R03.01.005",
+              "name": "Entrepiso mixto steel deck (chapa colaborante + conectores + capa H°)",
+              "unitOfMeasure": "m2",
+              "laborTrade": "ESTRUCTURA_METALICA",
+              "crewComposition": "1 Oficial Montador + 1 Oficial Albañil + 2 Ayudantes",
+              "standardLaborHoursPerUnit": 1.65,
+              "laborConditioningFactor": 1.15,
+              "laborConditioningNotes": "Fijación de chapa steel deck, pernos conectores, malla Q y colado de hormigón.",
+              "requiredEquipmentNotes": "Atornilladora, soldadora/conectores, bomba H°, regla vibratoria",
+              "officialHoursPerUnit": 0.825,
+              "helperHoursPerUnit": 0.825,
+              "defaultOfficials": 2,
+              "defaultHelpers": 2,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 14,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": [
+                {
+                  "predecessorItemCode": "R03.01.002",
+                  "dependencyType": "FS",
+                  "lagDays": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "R03.02",
+          "name": "Protección Anticorrosiva e Ignífuga",
+          "sortOrder": 2,
+          "items": [
+            {
+              "code": "R03.02.001",
+              "name": "Tratamiento anticorrosivo (desengrase, fondo epoxi y esmalte poliuretánico)",
+              "unitOfMeasure": "m2",
+              "laborTrade": "PINTURA",
+              "crewComposition": "1 Oficial Pintor Industrial + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.65,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Control de micraje seco y tiempo de repintado; ideal en taller previo a montaje.",
+              "requiredEquipmentNotes": "Equipo airless/compresor, medidor de espesor, EPP respiratorio",
+              "officialHoursPerUnit": 0.325,
+              "helperHoursPerUnit": 0.325,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 2,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": [
+                {
+                  "predecessorItemCode": "R03.01.004",
+                  "dependencyType": "SS",
+                  "lagDays": 1
+                }
+              ]
+            },
+            {
+              "code": "R03.02.002",
+              "name": "Pintura intumescente retardante de fuego (RF-60 / RF-90)",
+              "unitOfMeasure": "m2",
+              "laborTrade": "PINTURA",
+              "crewComposition": "1 Oficial Pintor Industrial Especializado + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.95,
+              "laborConditioningFactor": 1.2,
+              "laborConditioningNotes": "Aplicación certificada por capas según factor de masividad del perfil y norma vigente.",
+              "requiredEquipmentNotes": "Equipo airless alta presión, medidor de micraje húmedo/seco",
+              "officialHoursPerUnit": 0.475,
+              "helperHoursPerUnit": 0.475,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 2,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": [
+                {
+                  "predecessorItemCode": "R03.01.004",
+                  "dependencyType": "SS",
+                  "lagDays": 1
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R04",
+      "name": "PANELIZADO STEEL FRAMING (ESTRUCTURA LIVIANA GALVANIZADA)",
+      "sortOrder": 4,
+      "subChapters": [
+        {
+          "code": "R04.01",
+          "name": "Muros y Tabiques Galvanizados",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R04.01.001",
+              "name": "Panel exterior portante PGC/PGU 100 mm (calibre 0,90/1,25 mm) c/40 cm",
+              "unitOfMeasure": "m2",
+              "laborTrade": "STEEL_FRAMING",
+              "crewComposition": "1 Oficial Armador SF + 1 Medio Oficial",
+              "standardLaborHoursPerUnit": 1.15,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Incluye banda acústica/impermeable bajo solera, dinteles compuestos y tornillería T1.",
+              "requiredEquipmentNotes": "Atornilladoras inalámbricas, sierra sensitiva, nivel láser",
+              "officialHoursPerUnit": 0.575,
+              "helperHoursPerUnit": 0.575,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R04.01.002",
+              "name": "Panel interior portante PGC/PGU 100 mm c/40 cm",
+              "unitOfMeasure": "m2",
+              "laborTrade": "STEEL_FRAMING",
+              "crewComposition": "1 Oficial Armador SF + 1 Medio Oficial",
+              "standardLaborHoursPerUnit": 1.05,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Alineación modular coincidente con vigas de entrepiso/cabriadas (inline framing).",
+              "requiredEquipmentNotes": "Atornilladoras, tijera aviación, nivel láser",
+              "officialHoursPerUnit": 0.525,
+              "helperHoursPerUnit": 0.525,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R04.01.003",
+              "name": "Tabique interior no portante PGC/PGU 70 mm c/40 cm",
+              "unitOfMeasure": "m2",
+              "laborTrade": "STEEL_FRAMING",
+              "crewComposition": "1 Oficial Armador SF + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.75,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Previsión de refuerzos internos para muebles colgantes, TV y sanitarios.",
+              "requiredEquipmentNotes": "Atornilladoras, tijera corta chapa, nivel",
+              "officialHoursPerUnit": 0.375,
+              "helperHoursPerUnit": 0.375,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            }
+          ]
+        },
+        {
+          "code": "R04.02",
+          "name": "Entrepisos y Cabriadas en Steel Framing",
+          "sortOrder": 2,
+          "items": [
+            {
+              "code": "R04.02.001",
+              "name": "Entrepiso en Steel Framing (vigas PGC 200/250 mm + blocking + stiffeners)",
+              "unitOfMeasure": "m2",
+              "laborTrade": "STEEL_FRAMING",
+              "crewComposition": "1 Oficial Armador SF + 1 Medio Oficial + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.35,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Control riguroso de apoyos axiales, rigidizadores de alma y flecha admisible.",
+              "requiredEquipmentNotes": "Atornilladoras de torque, andamios, nivel láser",
+              "officialHoursPerUnit": 0.9,
+              "helperHoursPerUnit": 0.45,
+              "defaultOfficials": 2,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": [
+                {
+                  "predecessorItemCode": "R04.01.001",
+                  "dependencyType": "FS",
+                  "lagDays": 0
+                }
+              ]
+            },
+            {
+              "code": "R04.02.002",
+              "name": "Cabriadas y estructura de cubierta en Steel Framing (PGC 100/150 mm)",
+              "unitOfMeasure": "m2",
+              "laborTrade": "STEEL_FRAMING",
+              "crewComposition": "1 Oficial Armador SF + 1 Medio Oficial + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.45,
+              "laborConditioningFactor": 1.15,
+              "laborConditioningNotes": "Armado en banco y montaje en altura con arriostramiento temporal obligatorio.",
+              "requiredEquipmentNotes": "Banco de armado, andamios, arnés, atornilladoras",
+              "officialHoursPerUnit": 0.966667,
+              "helperHoursPerUnit": 0.483333,
+              "defaultOfficials": 2,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": [
+                {
+                  "predecessorItemCode": "R04.01.001",
+                  "dependencyType": "FS",
+                  "lagDays": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R05",
+      "name": "RIGIDIZACIÓN, DIAFRAGMAS Y ANCLAJES ESTRUCTURALES",
+      "sortOrder": 5,
+      "subChapters": [
+        {
+          "code": "R05.01",
+          "name": "Rigidización de Muros y Entrepisos",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R05.01.001",
+              "name": "Emplacado estructural exterior OSB 11,1 mm con juntas de dilatación 3 mm",
+              "unitOfMeasure": "m2",
+              "laborTrade": "STEEL_FRAMING",
+              "crewComposition": "1 Oficial Montador SF + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.45,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Colocación trabada con tornillos T2 punta mecha/aguja según plano de clavado.",
+              "requiredEquipmentNotes": "Atornilladora, sierra circular, escuadra, separadores 3 mm",
+              "officialHoursPerUnit": 0.225,
+              "helperHoursPerUnit": 0.225,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R05.01.002",
+              "name": "Placa estructural de entrepiso OSB 18 mm o fenólico 18 mm (encolado y atornillado)",
+              "unitOfMeasure": "m2",
+              "laborTrade": "STEEL_FRAMING",
+              "crewComposition": "1 Oficial Montador SF + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.55,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Adhesivo poliuretánico sobre alas de vigas para evitar crujidos y tornillería T2.",
+              "requiredEquipmentNotes": "Atornilladora, pistola aplicadora adhesivo, sierra circular",
+              "officialHoursPerUnit": 0.275,
+              "helperHoursPerUnit": 0.275,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R05.01.003",
+              "name": "Cruces de San Andrés y flejes metálicos galvanizados tensados",
+              "unitOfMeasure": "m",
+              "laborTrade": "STEEL_FRAMING",
+              "crewComposition": "1 Oficial Montador SF + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.4,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Tensado firme sin pandeo con cartelas de distribución según cálculo estructural.",
+              "requiredEquipmentNotes": "Tijera chapa, atornilladora, tensor de flejes",
+              "officialHoursPerUnit": 0.2,
+              "helperHoursPerUnit": 0.2,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R05.01.004",
+              "name": "Anclajes estructurales Hold-Down (HTT) con varilla roscada y anclaje químico",
+              "unitOfMeasure": "u",
+              "laborTrade": "STEEL_FRAMING",
+              "crewComposition": "1 Oficial Especializado SF + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.7,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Instalación crítica contra volcamiento por viento/sismo con tornillería estructural.",
+              "requiredEquipmentNotes": "Rotomartillo, soplador, llave torquimétrica, atornilladora",
+              "officialHoursPerUnit": 0.35,
+              "helperHoursPerUnit": 0.35,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R06",
+      "name": "BARRERAS Y AISLACIONES TERMOACÚSTICAS",
+      "sortOrder": 6,
+      "subChapters": [
+        {
+          "code": "R06.01",
+          "name": "Barreras Hidrófugas y de Vapor",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R06.01.001",
+              "name": "Barrera de agua y viento (membrana Tyvek / Wichi) con sellado de solapes",
+              "unitOfMeasure": "m2",
+              "laborTrade": "STEEL_FRAMING",
+              "crewComposition": "1 Oficial + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.22,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Solapes mínimos de 15 cm sellados con cinta acrílica; remate estanco en vanos.",
+              "requiredEquipmentNotes": "Engrapadora/atornilladora, cinta selladora, cutter",
+              "officialHoursPerUnit": 0.11,
+              "helperHoursPerUnit": 0.11,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R06.01.002",
+              "name": "Barrera de vapor (film polietileno 200 micrones) en cara caliente",
+              "unitOfMeasure": "m2",
+              "laborTrade": "OBRA_SECA",
+              "crewComposition": "1 Oficial + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.18,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Continuidad obligatoria en encuentros de muros y cielorrasos para evitar condensación.",
+              "requiredEquipmentNotes": "Cinta selladora, tijera, escalera",
+              "officialHoursPerUnit": 0.09,
+              "helperHoursPerUnit": 0.09,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            }
+          ]
+        },
+        {
+          "code": "R06.02",
+          "name": "Aislación Térmica y Acústica",
+          "sortOrder": 2,
+          "items": [
+            {
+              "code": "R06.02.001",
+              "name": "Aislación en cavidad de muros con lana de vidrio / roca 100 mm",
+              "unitOfMeasure": "m2",
+              "laborTrade": "OBRA_SECA",
+              "crewComposition": "1 Oficial + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.25,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Llenado completo sin aplastamiento ni huecos alrededor de cañerías y cajas eléctricas.",
+              "requiredEquipmentNotes": "EPP respiratorio y ocular, cuchillo aislante",
+              "officialHoursPerUnit": 0.125,
+              "helperHoursPerUnit": 0.125,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R06.02.002",
+              "name": "Aislación acústica en entrepisos (lana mineral + banda desolidarizadora)",
+              "unitOfMeasure": "m2",
+              "laborTrade": "OBRA_SECA",
+              "crewComposition": "1 Oficial + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.35,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Desacople acústico entre vigas y piso superior para reducir ruido de impacto.",
+              "requiredEquipmentNotes": "Cutter, herramientas manuales, EPP",
+              "officialHoursPerUnit": 0.175,
+              "helperHoursPerUnit": 0.175,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R06.02.003",
+              "name": "Aislación térmica en cubierta (lana de vidrio 150 mm o celulosa proyectada)",
+              "unitOfMeasure": "m2",
+              "laborTrade": "OBRA_SECA",
+              "crewComposition": "1 Oficial + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.35,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Trabajo en altura / entretecho; verificar ventilación bajo cubierta.",
+              "requiredEquipmentNotes": "Andamios, equipo soplado si es celulosa, EPP",
+              "officialHoursPerUnit": 0.175,
+              "helperHoursPerUnit": 0.175,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R07",
+      "name": "CERRAMIENTOS EXTERIORES EN SECO Y FACHADAS",
+      "sortOrder": 7,
+      "subChapters": [
+        {
+          "code": "R07.01",
+          "name": "Sistema EIFS y Placas Exteriores",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R07.01.001",
+              "name": "Sistema EIFS completo (EPS 50 mm, base coat, malla fibra de vidrio y revoque plástico)",
+              "unitOfMeasure": "m2",
+              "laborTrade": "REVOQUES_YESERIA",
+              "crewComposition": "1 Oficial Especializado EIFS + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.65,
+              "laborConditioningFactor": 1.15,
+              "laborConditioningNotes": "Incluye arandelas con tornillo, esquineros con malla y sellado elástico en aberturas; depende de clima.",
+              "requiredEquipmentNotes": "Andamios tubulares, llana dentada/lisa, mezcladora eléctrica",
+              "officialHoursPerUnit": 0.825,
+              "helperHoursPerUnit": 0.825,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 3,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R07.01.002",
+              "name": "Revestimiento exterior con placa cementicia 10 mm y junta tomada/visible",
+              "unitOfMeasure": "m2",
+              "laborTrade": "OBRA_SECA",
+              "crewComposition": "1 Oficial Montador + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.25,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Fijación con tornillos punta mecha con alas, junta elástica poliuretánica y sellador.",
+              "requiredEquipmentNotes": "Sierra circular con disco diamante/fibrocemento, atornilladora, andamios",
+              "officialHoursPerUnit": 0.625,
+              "helperHoursPerUnit": 0.625,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R07.01.003",
+              "name": "Siding cementicio texturado madera solapado sobre listones ventilados",
+              "unitOfMeasure": "m2",
+              "laborTrade": "OBRA_SECA",
+              "crewComposition": "1 Oficial Montador + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.15,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Cámara de aire ventilada, solape constante y perfil de arranque con malla anti-insectos.",
+              "requiredEquipmentNotes": "Ingletadora con disco fibrocemento, nivel láser, atornilladora",
+              "officialHoursPerUnit": 0.575,
+              "helperHoursPerUnit": 0.575,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R07.01.004",
+              "name": "Fachada ventilada de chapa acanalada / sinusoidal prepintada cal. 25",
+              "unitOfMeasure": "m2",
+              "laborTrade": "CUBIERTAS_ZINGUERIA",
+              "crewComposition": "1 Oficial Montador + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.95,
+              "laborConditioningFactor": 1.15,
+              "laborConditioningNotes": "Subestructura omega nivelada, tornillería color con arandela EPDM y babetas perimetrales.",
+              "requiredEquipmentNotes": "Andamios, atornilladora, plegadora/tijera chapa",
+              "officialHoursPerUnit": 0.475,
+              "helperHoursPerUnit": 0.475,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R08",
+      "name": "EMPLACADO INTERIOR EN SECO Y CIELORRASOS",
+      "sortOrder": 8,
+      "subChapters": [
+        {
+          "code": "R08.01",
+          "name": "Revestimiento Interior en Placa de Yeso",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R08.01.001",
+              "name": "Emplacado interior placa yeso estándar 12,5 mm con masillado nivel Q3",
+              "unitOfMeasure": "m2",
+              "laborTrade": "OBRA_SECA",
+              "crewComposition": "1 Oficial Durlockero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.75,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Tornillos T2 c/25 cm, cinta de papel microperforada y 3 manos de masilla lijada.",
+              "requiredEquipmentNotes": "Atornilladora con tope de profundidad, espátulas, lijadora jirafa",
+              "officialHoursPerUnit": 0.375,
+              "helperHoursPerUnit": 0.375,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 2,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R08.01.002",
+              "name": "Emplacado zona húmeda placa verde RH 12,5 mm (baños/cocinas/lavadero)",
+              "unitOfMeasure": "m2",
+              "laborTrade": "OBRA_SECA",
+              "crewComposition": "1 Oficial Durlockero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.8,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Separación de 15 mm respecto a piso terminado y sellado inferior impermeable.",
+              "requiredEquipmentNotes": "Atornilladora, nivel láser, espátulas",
+              "officialHoursPerUnit": 0.4,
+              "helperHoursPerUnit": 0.4,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 2,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R08.01.003",
+              "name": "Emplacado resistente al fuego placa roja RF 15 mm o doble placa acústica",
+              "unitOfMeasure": "m2",
+              "laborTrade": "OBRA_SECA",
+              "crewComposition": "1 Oficial Durlockero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.1,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Juntas trabadas entre primera y segunda capa y sellado perimetral acústico/ignífugo.",
+              "requiredEquipmentNotes": "Atornilladora, elevador de placas, espátulas",
+              "officialHoursPerUnit": 0.55,
+              "helperHoursPerUnit": 0.55,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 2,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R08.01.004",
+              "name": "Cielorraso suspendido junta tomada en placa yeso 12,5 mm con buña perimetral Z",
+              "unitOfMeasure": "m2",
+              "laborTrade": "OBRA_SECA",
+              "crewComposition": "1 Oficial Durlockero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.15,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Trabajo sobre cabeza; coordinación previa de pases de iluminación y conductos.",
+              "requiredEquipmentNotes": "Andamio móvil, nivel láser, elevador de placas, atornilladora",
+              "officialHoursPerUnit": 0.575,
+              "helperHoursPerUnit": 0.575,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 2,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R08.01.005",
+              "name": "Masillado integral nivel Q4 para iluminación rasante",
+              "unitOfMeasure": "m2",
+              "laborTrade": "OBRA_SECA",
+              "crewComposition": "1 Oficial Especializado + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.45,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Enduido fino continuo de toda la superficie y lijado con luz rasante de control.",
+              "requiredEquipmentNotes": "Lijadora con aspiración, llana ancha, reflector de inspección",
+              "officialHoursPerUnit": 0.225,
+              "helperHoursPerUnit": 0.225,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 2,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R09",
+      "name": "CUBIERTAS METÁLICAS Y ZINGUERÍA",
+      "sortOrder": 9,
+      "subChapters": [
+        {
+          "code": "R09.01",
+          "name": "Cubiertas y Paneles Aislados",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R09.01.001",
+              "name": "Cubierta de chapa sinusoidal/trapezoidal Cincalum o prepintada cal. 25",
+              "unitOfMeasure": "m2",
+              "laborTrade": "CUBIERTAS_ZINGUERIA",
+              "crewComposition": "1 Oficial Techista + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.85,
+              "laborConditioningFactor": 1.15,
+              "laborConditioningNotes": "Trabajo en altura; fijación en cresta con tornillos hexagonales EPDM y sellado de solapes.",
+              "requiredEquipmentNotes": "Arnés y línea de vida, andamios, atornilladora de impacto",
+              "officialHoursPerUnit": 0.425,
+              "helperHoursPerUnit": 0.425,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R09.01.002",
+              "name": "Cubierta de panel sándwich termoacústico (núcleo PIR/PUR 50 mm)",
+              "unitOfMeasure": "m2",
+              "laborTrade": "CUBIERTAS_ZINGUERIA",
+              "crewComposition": "1 Oficial Techista + 1 Medio Oficial + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.95,
+              "laborConditioningFactor": 1.2,
+              "laborConditioningNotes": "Manipulación de paneles largos en altura; requiere izaje cuidadoso para no abollar.",
+              "requiredEquipmentNotes": "Pluma/ventosas, andamios, arnés, sierra circular corte en frío",
+              "officialHoursPerUnit": 0.633333,
+              "helperHoursPerUnit": 0.316667,
+              "defaultOfficials": 2,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R09.01.003",
+              "name": "Cubierta plana metálica con membrana PVC/TPO y aislación rígida",
+              "unitOfMeasure": "m2",
+              "laborTrade": "CUBIERTAS_ZINGUERIA",
+              "crewComposition": "1 Oficial Impermeabilizador + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.2,
+              "laborConditioningFactor": 1.15,
+              "laborConditioningNotes": "Termosoldadura de solapes con equipo de aire caliente y prueba de estanqueidad.",
+              "requiredEquipmentNotes": "Soldadora automática de aire caliente, rodillo silicona, arnés",
+              "officialHoursPerUnit": 0.6,
+              "helperHoursPerUnit": 0.6,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            }
+          ]
+        },
+        {
+          "code": "R09.02",
+          "name": "Zinguería y Desagües de Techo",
+          "sortOrder": 2,
+          "items": [
+            {
+              "code": "R09.02.001",
+              "name": "Canaletas, babetas, cumbreras y cenefas en chapa galvanizada/prepintada cal. 24",
+              "unitOfMeasure": "m",
+              "laborTrade": "CUBIERTAS_ZINGUERIA",
+              "crewComposition": "1 Oficial Zinguero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.7,
+              "laborConditioningFactor": 1.15,
+              "laborConditioningNotes": "Fabricación a medida en plegadora, pendientes verificadas y sellado con poliuretano.",
+              "requiredEquipmentNotes": "Remachadora, tijera chapa, pistola sellador, andamios",
+              "officialHoursPerUnit": 0.35,
+              "helperHoursPerUnit": 0.35,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": [
+                {
+                  "predecessorItemCode": "R09.01.001",
+                  "dependencyType": "SS",
+                  "lagDays": 1
+                }
+              ]
+            },
+            {
+              "code": "R09.02.002",
+              "name": "Bajadas pluviales exteriores en chapa galvanizada/prepintada con grampas",
+              "unitOfMeasure": "m",
+              "laborTrade": "CUBIERTAS_ZINGUERIA",
+              "crewComposition": "1 Oficial Zinguero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.55,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Fijación firme a estructura sin perforar barrera hidrófuga sin sellador.",
+              "requiredEquipmentNotes": "Escalera/andamio, taladro, remachadora",
+              "officialHoursPerUnit": 0.275,
+              "helperHoursPerUnit": 0.275,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": [
+                {
+                  "predecessorItemCode": "R09.01.001",
+                  "dependencyType": "SS",
+                  "lagDays": 1
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R10",
+      "name": "CARPINTERÍAS, VIDRIOS Y HERRERÍA",
+      "sortOrder": 10,
+      "subChapters": [
+        {
+          "code": "R10.01",
+          "name": "Aberturas Exteriores e Interiores",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R10.01.001",
+              "name": "Ventanas y paños fijos de aluminio con RPT o PVC con DVH",
+              "unitOfMeasure": "m2",
+              "laborTrade": "CARPINTERIA_ABERTURAS",
+              "crewComposition": "1 Oficial Instalador + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.7,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Instalación sobre premarco/vano con cinta expansiva/membrana líquida de estanqueidad.",
+              "requiredEquipmentNotes": "Nivel láser, atornilladora, pistola sellador, ventosas",
+              "officialHoursPerUnit": 0.935,
+              "helperHoursPerUnit": 0.765,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R10.01.002",
+              "name": "Puertas exteriores de seguridad metálicas / aluminio con barral",
+              "unitOfMeasure": "u",
+              "laborTrade": "CARPINTERIA_ABERTURAS",
+              "crewComposition": "1 Oficial Instalador + 1 Ayudante",
+              "standardLaborHoursPerUnit": 3.5,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Fijación a perfiles estructurales king/jack reforzados y regulación de cerradura multipunto.",
+              "requiredEquipmentNotes": "Nivel láser, atornilladora, herramientas de ajuste",
+              "officialHoursPerUnit": 1.925,
+              "helperHoursPerUnit": 1.575,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R10.01.003",
+              "name": "Puertas interiores tipo placa con marco metálico para obra seca",
+              "unitOfMeasure": "u",
+              "laborTrade": "CARPINTERIA_ABERTURAS",
+              "crewComposition": "1 Oficial Carpintero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 2.2,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Marco compatible con espesor de tabique en seco y burlete perimetral.",
+              "requiredEquipmentNotes": "Nivel, atornilladora, espuma poliuretánica baja expansión",
+              "officialHoursPerUnit": 1.21,
+              "helperHoursPerUnit": 0.99,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R10.01.004",
+              "name": "Barandas y defensas metálicas con vidrio laminado 5+5 mm",
+              "unitOfMeasure": "m",
+              "laborTrade": "VIDRIERIA",
+              "crewComposition": "1 Oficial Herrero + 1 Oficial Vidriero",
+              "standardLaborHoursPerUnit": 2.4,
+              "laborConditioningFactor": 1.15,
+              "laborConditioningNotes": "Anclaje estructural a viga de borde de entrepiso/balcón; manipulación con ventosas.",
+              "requiredEquipmentNotes": "Soldadora/torquímetro, ventosas, nivel láser",
+              "officialHoursPerUnit": 2.4,
+              "helperHoursPerUnit": 0.0,
+              "defaultOfficials": 2,
+              "defaultHelpers": 0,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R11",
+      "name": "INSTALACIONES EN SECO (ELÉCTRICA, SANITARIA, GAS Y CLIMA)",
+      "sortOrder": 11,
+      "subChapters": [
+        {
+          "code": "R11.01",
+          "name": "Instalación Eléctrica en Tabiques Secos",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R11.01.001",
+              "name": "Acometida, pilar, puesta a tierra y tablero seccional normalizado",
+              "unitOfMeasure": "gl",
+              "laborTrade": "ELECTRICIDAD",
+              "crewComposition": "1 Electricista Matriculado + 1 Ayudante",
+              "standardLaborHoursPerUnit": 16.0,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Cumplimiento estricto AEA 90364 con puesta a tierra de masas metálicas estructurales.",
+              "requiredEquipmentNotes": "Telurímetro, megóhmetro, herramientas aisladas",
+              "officialHoursPerUnit": 8.8,
+              "helperHoursPerUnit": 7.2,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R11.01.002",
+              "name": "Boca eléctrica / tomacorriente / datos en tabique Steel Framing",
+              "unitOfMeasure": "u",
+              "laborTrade": "ELECTRICIDAD",
+              "crewComposition": "1 Electricista Matriculado + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.65,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Caño metálico semipesado o corrugado ignífugo con ojales plásticos obligatorios en punchings.",
+              "requiredEquipmentNotes": "Mecha copa, pasacables, pinza amperométrica",
+              "officialHoursPerUnit": 0.9075,
+              "helperHoursPerUnit": 0.7425,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            }
+          ]
+        },
+        {
+          "code": "R11.02",
+          "name": "Instalaciones Sanitarias, Gas y Climatización",
+          "sortOrder": 2,
+          "items": [
+            {
+              "code": "R11.02.001",
+              "name": "Red de agua fría/caliente en termofusión con aislación en tabiques secos",
+              "unitOfMeasure": "gl",
+              "laborTrade": "SANITARIA",
+              "crewComposition": "1 Sanitarista Matriculado + 1 Ayudante",
+              "standardLaborHoursPerUnit": 24.0,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Aislación anticondensación obligatoria en toda cañería dentro de cavidad metálica + prueba hidráulica.",
+              "requiredEquipmentNotes": "Termofusora, bomba de presión, grampas con goma acústica",
+              "officialHoursPerUnit": 12.0,
+              "helperHoursPerUnit": 12.0,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R11.02.002",
+              "name": "Red de desagües cloacales y pluviales en polipropileno insonorizado",
+              "unitOfMeasure": "gl",
+              "laborTrade": "SANITARIA",
+              "crewComposition": "1 Sanitarista Matriculado + 1 Ayudante",
+              "standardLaborHoursPerUnit": 22.0,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Uso de cañería insonorizada o aislación acústica en bajadas dentro de tabiques livianos.",
+              "requiredEquipmentNotes": "Cortatubos, nivel, soportes antivibratorios",
+              "officialHoursPerUnit": 11.0,
+              "helperHoursPerUnit": 11.0,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R11.02.003",
+              "name": "Provisión y colocación de artefactos sanitarios y griferías",
+              "unitOfMeasure": "gl",
+              "laborTrade": "SANITARIA",
+              "crewComposition": "1 Sanitarista Matriculado + 1 Ayudante",
+              "standardLaborHoursPerUnit": 18.0,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Fijación sobre placas de refuerzo metálicas/fenólicas previstas en el panelizado.",
+              "requiredEquipmentNotes": "Llaves, nivel, sellador neutro fungicida",
+              "officialHoursPerUnit": 9.0,
+              "helperHoursPerUnit": 9.0,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R11.02.004",
+              "name": "Instalación de gas natural/envasado (cañería, llaves y pruebas NAG-200)",
+              "unitOfMeasure": "gl",
+              "laborTrade": "GAS_MATRICULADO",
+              "crewComposition": "1 Gasista Matriculado + 1 Ayudante",
+              "standardLaborHoursPerUnit": 22.0,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Aislación dieléctrica contra contacto con perfiles galvanizados e inspección oficial.",
+              "requiredEquipmentNotes": "Termofusora gas, manómetro, detector fugas",
+              "officialHoursPerUnit": 12.1,
+              "helperHoursPerUnit": 9.9,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R11.02.005",
+              "name": "Preinstalación de aire acondicionado split/multisplit con desagüe embutido",
+              "unitOfMeasure": "u",
+              "laborTrade": "CLIMATIZACION",
+              "crewComposition": "1 Técnico Climatización + 1 Ayudante",
+              "standardLaborHoursPerUnit": 3.5,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Cajas de preinstalación con desagüe verificado y refuerzo estructural para unidad interior.",
+              "requiredEquipmentNotes": "Dobladora de caños, bomba de vacío, nivel",
+              "officialHoursPerUnit": 1.925,
+              "helperHoursPerUnit": 1.575,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R12",
+      "name": "PISOS, REVESTIMIENTOS Y PINTURAS",
+      "sortOrder": 12,
+      "subChapters": [
+        {
+          "code": "R12.01",
+          "name": "Terminaciones de Pisos y Paredes",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R12.01.001",
+              "name": "Carpeta liviana autonivelante o cemento alisado sobre entrepiso seco",
+              "unitOfMeasure": "m2",
+              "laborTrade": "PISOS_REVESTIMIENTOS",
+              "crewComposition": "1 Oficial Colocador + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.85,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Imprimación previa y malla fibra sobre placa rígida; control de sobrecarga estructural.",
+              "requiredEquipmentNotes": "Mezcladora, rodillo de púas, nivel láser",
+              "officialHoursPerUnit": 0.425,
+              "helperHoursPerUnit": 0.425,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 2,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R12.01.002",
+              "name": "Colocación de porcelanato/cerámico en pisos y baños con adhesivo flexible",
+              "unitOfMeasure": "m2",
+              "laborTrade": "PISOS_REVESTIMIENTOS",
+              "crewComposition": "1 Oficial Colocador + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.5,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Obligatorio adhesivo C2TE flexible y membrana líquida impermeabilizante en zonas de ducha.",
+              "requiredEquipmentNotes": "Cortadora porcelanato, llana dentada, nivel láser",
+              "officialHoursPerUnit": 0.75,
+              "helperHoursPerUnit": 0.75,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 2,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": [
+                {
+                  "predecessorItemCode": "R12.01.001",
+                  "dependencyType": "FS",
+                  "lagDays": 3
+                }
+              ]
+            },
+            {
+              "code": "R12.01.003",
+              "name": "Piso vinílico SPC / madera flotante con manta acústica bajo piso",
+              "unitOfMeasure": "m2",
+              "laborTrade": "PISOS_REVESTIMIENTOS",
+              "crewComposition": "1 Oficial Colocador + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.65,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Requiere planicidad máxima 2 mm cada 2 m y junta de dilatación perimetral.",
+              "requiredEquipmentNotes": "Ingletadora/guillotina, separadores, mazo goma",
+              "officialHoursPerUnit": 0.325,
+              "helperHoursPerUnit": 0.325,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": [
+                {
+                  "predecessorItemCode": "R12.01.001",
+                  "dependencyType": "FS",
+                  "lagDays": 3
+                }
+              ]
+            },
+            {
+              "code": "R12.01.004",
+              "name": "Zócalos de EPS/PVC o porcelanato con terminación continua",
+              "unitOfMeasure": "m",
+              "laborTrade": "PISOS_REVESTIMIENTOS",
+              "crewComposition": "1 Oficial Colocador + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.35,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Cortes a 45° y sellado superior pintable.",
+              "requiredEquipmentNotes": "Ingletadora, pistola de adhesivo",
+              "officialHoursPerUnit": 0.175,
+              "helperHoursPerUnit": 0.175,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 2,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": [
+                {
+                  "predecessorItemCode": "R12.01.002",
+                  "dependencyType": "FS",
+                  "lagDays": 1
+                }
+              ]
+            },
+            {
+              "code": "R12.01.005",
+              "name": "Pintura látex interior en muros y cielorrasos (sellador + 2/3 manos)",
+              "unitOfMeasure": "m2",
+              "laborTrade": "PINTURA",
+              "crewComposition": "1 Oficial Pintor + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.45,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Imprimación selladora específica para placa de yeso antes de las manos de terminación.",
+              "requiredEquipmentNotes": "Rodillos antigota, lijadora, cobertores",
+              "officialHoursPerUnit": 0.225,
+              "helperHoursPerUnit": 0.225,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 2,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": [
+                {
+                  "predecessorItemCode": "R12.01.004",
+                  "dependencyType": "FS",
+                  "lagDays": 0
+                }
+              ]
+            },
+            {
+              "code": "R12.01.006",
+              "name": "Pintura exterior elastomérica / revestimiento texturado sobre fachadas",
+              "unitOfMeasure": "m2",
+              "laborTrade": "PINTURA",
+              "crewComposition": "1 Oficial Pintor + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.6,
+              "laborConditioningFactor": 1.15,
+              "laborConditioningNotes": "Trabajo en altura sobre andamio; evitar aplicación bajo sol directo o lluvia inminente.",
+              "requiredEquipmentNotes": "Andamios, rodillos/llana, equipo airless",
+              "officialHoursPerUnit": 0.3,
+              "helperHoursPerUnit": 0.3,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 2,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R13",
+      "name": "EQUIPAMIENTO",
+      "sortOrder": 13,
+      "subChapters": [
+        {
+          "code": "R13.01",
+          "name": "Equipamiento Metálico y Fijo de Obra",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R13.01.001",
+              "name": "Escalera metálica estructural con peldaños de madera o chapa plegada",
+              "unitOfMeasure": "gl",
+              "laborTrade": "ESTRUCTURA_METALICA",
+              "crewComposition": "1 Oficial Herrero + 1 Oficial Carpintero",
+              "standardLaborHoursPerUnit": 28.0,
+              "laborConditioningFactor": 1.15,
+              "laborConditioningNotes": "Replanteo exacto de altura piso-piso, soldadura vista prolija y fijación a vigas.",
+              "requiredEquipmentNotes": "Soldadora TIG/MIG, nivel láser, amoladora, taladro",
+              "officialHoursPerUnit": 28.0,
+              "helperHoursPerUnit": 0.0,
+              "defaultOfficials": 2,
+              "defaultHelpers": 0,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R13.01.002",
+              "name": "Pérgola / galería metálica con perfiles tubulares y cobertura policarbonato/chapa",
+              "unitOfMeasure": "m2",
+              "laborTrade": "ESTRUCTURA_METALICA",
+              "crewComposition": "1 Oficial Herrero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 2.2,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Anclaje a bases de hormigón y sellado de encuentros con fachada.",
+              "requiredEquipmentNotes": "Soldadora, atornilladora, nivel láser, andamios",
+              "officialHoursPerUnit": 1.1,
+              "helperHoursPerUnit": 1.1,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R13.01.003",
+              "name": "Amoblamiento de cocina (bajo mesada y alacenas) fijado a refuerzos en seco",
+              "unitOfMeasure": "m",
+              "laborTrade": "MOBILIARIO_EQUIPAMIENTO",
+              "crewComposition": "1 Oficial Instalador + 1 Ayudante",
+              "standardLaborHoursPerUnit": 3.4,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Anclaje obligatorio sobre perfiles/placas de refuerzo; nivelación y ajuste de herrajes.",
+              "requiredEquipmentNotes": "Nivel láser, atornilladora, sierra de inmersión",
+              "officialHoursPerUnit": 1.87,
+              "helperHoursPerUnit": 1.53,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R13.01.004",
+              "name": "Frente e interior de placares / vestidores en melamina",
+              "unitOfMeasure": "m2",
+              "laborTrade": "MOBILIARIO_EQUIPAMIENTO",
+              "crewComposition": "1 Oficial Instalador + 1 Ayudante",
+              "standardLaborHoursPerUnit": 2.8,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Replanteo una vez terminados pisos y cielorrasos.",
+              "requiredEquipmentNotes": "Atornilladora, nivel láser",
+              "officialHoursPerUnit": 1.54,
+              "helperHoursPerUnit": 1.26,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R13.01.005",
+              "name": "Parrilla / asador metálico prefabricado con campana y conducto aislado",
+              "unitOfMeasure": "gl",
+              "laborTrade": "ESTRUCTURA_METALICA",
+              "crewComposition": "1 Oficial Herrero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 14.0,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Conducto doble pared aislado obligatorio al atravesar cubiertas o tabiques en seco.",
+              "requiredEquipmentNotes": "Atornilladora, remachadora, sellador alta temperatura",
+              "officialHoursPerUnit": 7.0,
+              "helperHoursPerUnit": 7.0,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R14",
+      "name": "VARIOS Y LIMPIEZA FINAL",
+      "sortOrder": 14,
+      "subChapters": [
+        {
+          "code": "R14.01",
+          "name": "Cierre y Entrega de Obra",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R14.01.001",
+              "name": "Sellados perimetrales elásticos y pruebas finales de estanqueidad",
+              "unitOfMeasure": "gl",
+              "laborTrade": "STEEL_FRAMING",
+              "crewComposition": "1 Oficial + 1 Ayudante",
+              "standardLaborHoursPerUnit": 12.0,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Revisión integral de juntas exteriores, babetas y encuentros de aberturas.",
+              "requiredEquipmentNotes": "Pistolas de sellador, escaleras",
+              "officialHoursPerUnit": 6.0,
+              "helperHoursPerUnit": 6.0,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R14.01.002",
+              "name": "Limpieza periódica y limpieza fina final de obra en seco",
+              "unitOfMeasure": "gl",
+              "laborTrade": "LIMPIEZA_VARIOS",
+              "crewComposition": "2 Ayudantes",
+              "standardLaborHoursPerUnit": 20.0,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Aspirado fino de polvo de yeso, limpieza de vidrios, perfiles y pisos.",
+              "requiredEquipmentNotes": "Aspiradora industrial HEPA, elementos de limpieza",
+              "officialHoursPerUnit": 0.0,
+              "helperHoursPerUnit": 20.0,
+              "defaultOfficials": 0,
+              "defaultHelpers": 2,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Ingeniería Steel Framing INCOSE Argentina / CYPE Generador de Precios Argentina / Durlock-Knauf",
+              "defaultItemPredecessors": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "schedulingDefaults": {
+    "workdayHours": 8.0,
+    "includeSaturdays": false,
+    "roundingPolicy": "CEILING_WHOLE_WORKING_DAY",
+    "allowHalfDays": false,
+    "laborFormula": "BOTTLENECK_MAX_OFFICIAL_HELPER"
+  },
+  "chapterDependencies": [
+    {
+      "chapterCode": "R02",
+      "predecessorChapterCode": "R01",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Limpieza y replanteo de precisión previos a excavación y platea."
+    },
+    {
+      "chapterCode": "R03",
+      "predecessorChapterCode": "R02",
+      "dependencyType": "FS",
+      "lagDays": 7,
+      "reason": "Curado mínimo de platea/bases H°A° antes de montar y torquear columnas metálicas."
+    },
+    {
+      "chapterCode": "R04",
+      "predecessorChapterCode": "R02",
+      "dependencyType": "FS",
+      "lagDays": 7,
+      "reason": "Curado y planicidad de platea listos para fijación de soleras Steel Framing."
+    },
+    {
+      "chapterCode": "R04",
+      "predecessorChapterCode": "R03",
+      "dependencyType": "SS",
+      "lagDays": 2,
+      "reason": "Montaje de panelizado coordinado con estructura metálica pesada."
+    },
+    {
+      "chapterCode": "R05",
+      "predecessorChapterCode": "R04",
+      "dependencyType": "SS",
+      "lagDays": 1,
+      "reason": "Rigidización con OSB, cruces y hold-downs inmediata al montaje de paneles."
+    },
+    {
+      "chapterCode": "R09",
+      "predecessorChapterCode": "R03",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Estructura portante principal montada."
+    },
+    {
+      "chapterCode": "R09",
+      "predecessorChapterCode": "R05",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Diafragmas y arriostramientos completos antes de colocar cubiertas."
+    },
+    {
+      "chapterCode": "R06",
+      "predecessorChapterCode": "R05",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Emplacado OSB completo para aplicar barreras agua/viento."
+    },
+    {
+      "chapterCode": "R06",
+      "predecessorChapterCode": "R09",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Cubierta cerrada para proteger lanas minerales de la humedad."
+    },
+    {
+      "chapterCode": "R10",
+      "predecessorChapterCode": "R05",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Vanos estructurales rigidizados para aberturas."
+    },
+    {
+      "chapterCode": "R10",
+      "predecessorChapterCode": "R06",
+      "dependencyType": "SS",
+      "lagDays": 1,
+      "reason": "Solape estanco de membrana hidrófuga en vanos con premarcos."
+    },
+    {
+      "chapterCode": "R07",
+      "predecessorChapterCode": "R06",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Barrera hidrófuga continua lista para EIFS o placas exteriores."
+    },
+    {
+      "chapterCode": "R07",
+      "predecessorChapterCode": "R10",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Aberturas colocadas para ejecutar sellados y remates de fachada."
+    },
+    {
+      "chapterCode": "R11",
+      "predecessorChapterCode": "R05",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Estructura y punchings listos para tendido de instalaciones en seco."
+    },
+    {
+      "chapterCode": "R11",
+      "predecessorChapterCode": "R09",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Obra techada para tendido eléctrico y sanitario seguro."
+    },
+    {
+      "chapterCode": "R08",
+      "predecessorChapterCode": "R06",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Aislaciones termoacústicas y barrera de vapor completas en cavidades."
+    },
+    {
+      "chapterCode": "R08",
+      "predecessorChapterCode": "R11",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Pruebas hidráulicas, de gas y continuidad eléctrica aprobadas antes de emplacar."
+    },
+    {
+      "chapterCode": "R12",
+      "predecessorChapterCode": "R07",
+      "dependencyType": "FS",
+      "lagDays": 3,
+      "reason": "Curado de sistema EIFS y fachadas exteriores previo a pintura exterior."
+    },
+    {
+      "chapterCode": "R12",
+      "predecessorChapterCode": "R08",
+      "dependencyType": "FS",
+      "lagDays": 2,
+      "reason": "Secado y lijado de masillado Q3/Q4 antes de pisos y pinturas."
+    },
+    {
+      "chapterCode": "R12",
+      "predecessorChapterCode": "R10",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Cierre hermético con aberturas y vidrios previo a terminaciones."
+    },
+    {
+      "chapterCode": "R13",
+      "predecessorChapterCode": "R12",
+      "dependencyType": "FS",
+      "lagDays": 2,
+      "reason": "Pisos y pinturas secas para montaje de escaleras y mobiliario."
+    },
+    {
+      "chapterCode": "R14",
+      "predecessorChapterCode": "R12",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Terminaciones completas previo a sellados y limpieza final."
+    },
+    {
+      "chapterCode": "R14",
+      "predecessorChapterCode": "R13",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Equipamiento instalado previo a entrega final."
+    }
+  ]
+}

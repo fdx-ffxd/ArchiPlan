@@ -1,0 +1,53 @@
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.label {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ink-secondary);
+}
+
+.requiredMark {
+  margin-left: 3px;
+  font-family: var(--font-mono);
+  color: var(--ink-primary);
+}
+
+.hint {
+  font-size: 11px;
+  color: var(--ink-secondary);
+}
+
+.error {
+  padding: 4px 6px;
+  border: 1px solid var(--accent-dark);
+  background-color: var(--bg-ribbon);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+
+.readonlyBox {
+  padding: 9px 10px;
+  border: 1px solid var(--border-light);
+  background-color: var(--bg-surface);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.readonlyValue {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+
+.monoValue {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}

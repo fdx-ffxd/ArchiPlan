@@ -1,0 +1,1539 @@
+{
+  "schemaVersion": "3.0-catalog-scheduling",
+  "includesPrices": false,
+  "template": {
+    "code": "MADERA",
+    "name": "Obra en Madera / Wood Frame / MLE",
+    "description": "Catálogo estructural y de tiempos normalizados (14 rubros, 14 subrubros, 60 ítems) con rendimientos Oficial/Ayudante (jornada 8 h), cuadrilla recomendada, tiempos técnicos de espera y 21 reglas de precedencia constructiva (MADERA), sin precios base."
+  },
+  "chapters": [
+    {
+      "code": "R01",
+      "name": "TRABAJOS PRELIMINARES",
+      "sortOrder": 1,
+      "subChapters": [
+        {
+          "code": "R01.01",
+          "name": "Preliminares, Acopio y Replanteo",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R01.01.001",
+              "name": "Limpieza de terreno y retiro de capa vegetal",
+              "unitOfMeasure": "m2",
+              "laborTrade": "LIMPIEZA_VARIOS",
+              "crewComposition": "2 Ayudantes",
+              "standardLaborHoursPerUnit": 0.15,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Despeje para estiba seca de madera y acceso de camión.",
+              "requiredEquipmentNotes": "Desmalezadora, herramientas manuales",
+              "officialHoursPerUnit": 0.0,
+              "helperHoursPerUnit": 0.15,
+              "defaultOfficials": 0,
+              "defaultHelpers": 2,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R01.01.002",
+              "name": "Obrador, galpón/toldo de acopio ventilado para madera y servicios",
+              "unitOfMeasure": "m2",
+              "laborTrade": "CARPINTERIA_MADERA",
+              "crewComposition": "1 Oficial Carpintero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 2.6,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Estiba elevada sobre separadores con circulación de aire para mantener humedad <18 %.",
+              "requiredEquipmentNotes": "Tarimas, separadores, lonas transpirables, higrómetro",
+              "officialHoursPerUnit": 1.3,
+              "helperHoursPerUnit": 1.3,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R01.01.003",
+              "name": "Cerco de obra y cartel reglamentario",
+              "unitOfMeasure": "m",
+              "laborTrade": "CARPINTERIA_MADERA",
+              "crewComposition": "1 Oficial + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.7,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Posteado perimetral con portón de descarga.",
+              "requiredEquipmentNotes": "Hoyadora, nivel, herramientas manuales",
+              "officialHoursPerUnit": 0.35,
+              "helperHoursPerUnit": 0.35,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R01.01.004",
+              "name": "Nivelación de terreno y replanteo de precisión de ejes y pilotes",
+              "unitOfMeasure": "m2",
+              "laborTrade": "CARPINTERIA_MADERA",
+              "crewComposition": "1 Oficial Especializado + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.3,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Control exacto de escuadras y cotas de nivel de pilotes/vigas.",
+              "requiredEquipmentNotes": "Nivel óptico/láser, estacas, hilos",
+              "officialHoursPerUnit": 0.15,
+              "helperHoursPerUnit": 0.15,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R02",
+      "name": "FUNDACIONES ELEVADAS Y BASES DE APOYO",
+      "sortOrder": 2,
+      "subChapters": [
+        {
+          "code": "R02.01",
+          "name": "Excavaciones y Fundaciones",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R02.01.001",
+              "name": "Excavación para pilotes, zapatas o zanjas de cimentación",
+              "unitOfMeasure": "m3",
+              "laborTrade": "MOVIMIENTO_SUELOS",
+              "crewComposition": "1 Maquinista + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.85,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Verificación de suelo firme y drenaje perimetral para evitar estancamiento bajo plataforma.",
+              "requiredEquipmentNotes": "Hoyadora mecánica / retroexcavadora, palas",
+              "officialHoursPerUnit": 0.3825,
+              "helperHoursPerUnit": 0.4675,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R02.01.002",
+              "name": "Pilotes de H°A° con herrajes metálicos regulables en cabeza",
+              "unitOfMeasure": "u",
+              "laborTrade": "HORMIGON_ARMADO",
+              "crewComposition": "1 Oficial + 1 Ayudante",
+              "standardLaborHoursPerUnit": 2.4,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Alineación estricta y separación mínima 30 cm del terreno natural para ventilación.",
+              "requiredEquipmentNotes": "Hormigonera, nivel láser, moldes cilíndricos",
+              "officialHoursPerUnit": 1.2,
+              "helperHoursPerUnit": 1.2,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 7,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": [
+                {
+                  "predecessorItemCode": "R02.01.001",
+                  "dependencyType": "FS",
+                  "lagDays": 0
+                }
+              ]
+            },
+            {
+              "code": "R02.01.003",
+              "name": "Pilotes de madera dura o pino impregnado CCA (hincado/hormigonado en base)",
+              "unitOfMeasure": "u",
+              "laborTrade": "CARPINTERIA_MADERA",
+              "crewComposition": "1 Oficial Carpintero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.85,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Tratamiento bituminoso en zona de contacto con hormigón/suelo y control de aplome.",
+              "requiredEquipmentNotes": "Hoyadora, nivel, herramientas de carpintería",
+              "officialHoursPerUnit": 0.925,
+              "helperHoursPerUnit": 0.925,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": [
+                {
+                  "predecessorItemCode": "R02.01.001",
+                  "dependencyType": "FS",
+                  "lagDays": 0
+                }
+              ]
+            },
+            {
+              "code": "R02.01.004",
+              "name": "Platea de fundación de H°A° con barrera hidrófuga bajo soleras",
+              "unitOfMeasure": "m3",
+              "laborTrade": "HORMIGON_ARMADO",
+              "crewComposition": "1 Oficial Armador + 1 Oficial Albañil + 2 Ayudantes",
+              "standardLaborHoursPerUnit": 8.8,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Nivelación fina de borde y membrana asfáltica/EPDM obligatoria bajo solera de arranque.",
+              "requiredEquipmentNotes": "Mixer/hormigonera, vibrador, nivel láser",
+              "officialHoursPerUnit": 4.4,
+              "helperHoursPerUnit": 4.4,
+              "defaultOfficials": 2,
+              "defaultHelpers": 2,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 7,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": [
+                {
+                  "predecessorItemCode": "R02.01.001",
+                  "dependencyType": "FS",
+                  "lagDays": 0
+                }
+              ]
+            },
+            {
+              "code": "R02.01.005",
+              "name": "Anclajes metálicos galvanizados (estribos U, escuadras y pernos) a fundación",
+              "unitOfMeasure": "u",
+              "laborTrade": "CARPINTERIA_MADERA",
+              "crewComposition": "1 Oficial Carpintero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.45,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Torqueo controlado y separación capilar entre hormigón y madera.",
+              "requiredEquipmentNotes": "Rotomartillo, llave de impacto, nivel",
+              "officialHoursPerUnit": 0.225,
+              "helperHoursPerUnit": 0.225,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": [
+                {
+                  "predecessorItemCode": "R02.01.002",
+                  "dependencyType": "FS",
+                  "lagDays": 7
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R03",
+      "name": "PLATAFORMA, VIGAS Y ENTREPISOS DE MADERA",
+      "sortOrder": 3,
+      "subChapters": [
+        {
+          "code": "R03.01",
+          "name": "Estructura Horizontal de Madera",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R03.01.001",
+              "name": "Vigas principales de madera laminada encolada (MLE) o eucalipto/pino estructural",
+              "unitOfMeasure": "m3",
+              "laborTrade": "CARPINTERIA_MADERA",
+              "crewComposition": "1 Oficial Carpintero Estructural + 2 Ayudantes",
+              "standardLaborHoursPerUnit": 14.5,
+              "laborConditioningFactor": 1.15,
+              "laborConditioningNotes": "Verificación de humedad (<16 %), precorte en banco e izaje asistido en luces grandes.",
+              "requiredEquipmentNotes": "Sierra circular gran corte, grúa/aparejo, nivel láser",
+              "officialHoursPerUnit": 4.833333,
+              "helperHoursPerUnit": 9.666667,
+              "defaultOfficials": 1,
+              "defaultHelpers": 2,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R03.01.002",
+              "name": "Entramado de piso / plataforma con tirantes 2\"x6\" / 2\"x8\" y cadenetas",
+              "unitOfMeasure": "m2",
+              "laborTrade": "CARPINTERIA_MADERA",
+              "crewComposition": "1 Oficial Carpintero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.1,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Módulo c/40 cm, barrera inferior contra humedad/roedores y conectores metálicos.",
+              "requiredEquipmentNotes": "Ingletadora, clavadora neumática, atornilladora",
+              "officialHoursPerUnit": 0.55,
+              "helperHoursPerUnit": 0.55,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R03.01.003",
+              "name": "Entrepiso con vigas de madera a la vista y entablonado machimbrado 1\"",
+              "unitOfMeasure": "m2",
+              "laborTrade": "CARPINTERIA_MADERA",
+              "crewComposition": "1 Oficial Carpintero Especializado + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.45,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Madera cepillada 4 caras y lijada; fijación oculta o prolija en cara vista.",
+              "requiredEquipmentNotes": "Cepilladora/lijadora, clavadora, nivel láser",
+              "officialHoursPerUnit": 0.725,
+              "helperHoursPerUnit": 0.725,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R03.01.004",
+              "name": "Diafragma de plataforma/entrepiso en placa OSB 18 mm o fenólico estructural",
+              "unitOfMeasure": "m2",
+              "laborTrade": "CARPINTERIA_MADERA",
+              "crewComposition": "1 Oficial Carpintero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.5,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Encolado poliuretánico sobre vigas + atornillado para eliminar crujidos.",
+              "requiredEquipmentNotes": "Atornilladora, sierra circular, pistola adhesivo",
+              "officialHoursPerUnit": 0.25,
+              "helperHoursPerUnit": 0.25,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": [
+                {
+                  "predecessorItemCode": "R03.01.002",
+                  "dependencyType": "FS",
+                  "lagDays": 0
+                }
+              ]
+            },
+            {
+              "code": "R03.01.005",
+              "name": "Aislación termoacústica bajo plataforma y en entrepiso (lana mineral + film)",
+              "unitOfMeasure": "m2",
+              "laborTrade": "OBRA_SECA",
+              "crewComposition": "1 Oficial + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.35,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Colocación con soporte de malla inferior en plataforma elevada.",
+              "requiredEquipmentNotes": "Engrapadora industrial, cutter, EPP",
+              "officialHoursPerUnit": 0.175,
+              "helperHoursPerUnit": 0.175,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R04",
+      "name": "ESTRUCTURA VERTICAL WOOD FRAME Y POSTES-VIGAS",
+      "sortOrder": 4,
+      "subChapters": [
+        {
+          "code": "R04.01",
+          "name": "Bastidores y Pórticos de Madera",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R04.01.001",
+              "name": "Bastidor exterior portante Wood Frame 2\"x4\" o 2\"x6\" (pino seco/CCA) c/40 cm",
+              "unitOfMeasure": "m2",
+              "laborTrade": "CARPINTERIA_MADERA",
+              "crewComposition": "1 Oficial Armador Wood Frame + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.1,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Control de humedad de madera (<18 %), solera inferior impregnada CCA y doble solera superior.",
+              "requiredEquipmentNotes": "Ingletadora, clavadora neumática, nivel láser, higrómetro",
+              "officialHoursPerUnit": 0.55,
+              "helperHoursPerUnit": 0.55,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R04.01.002",
+              "name": "Bastidor interior portante y tabiques divisorios Wood Frame 2\"x4\"",
+              "unitOfMeasure": "m2",
+              "laborTrade": "CARPINTERIA_MADERA",
+              "crewComposition": "1 Oficial Armador Wood Frame + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.9,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Alineación con ejes de vigas y refuerzos para muebles/artefactos.",
+              "requiredEquipmentNotes": "Ingletadora, clavadora neumática, nivel",
+              "officialHoursPerUnit": 0.45,
+              "helperHoursPerUnit": 0.45,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R04.01.003",
+              "name": "Columnas y pórticos de madera laminada encolada (MLE) o maciza cepillada",
+              "unitOfMeasure": "m3",
+              "laborTrade": "CARPINTERIA_MADERA",
+              "crewComposition": "1 Oficial Carpintero Estructural + 2 Ayudantes",
+              "standardLaborHoursPerUnit": 16.0,
+              "laborConditioningFactor": 1.15,
+              "laborConditioningNotes": "Herrajes ocultos o vistos galvanizados; protección climática durante montaje.",
+              "requiredEquipmentNotes": "Fresadora, taladro, aparejo/pluma, nivel láser",
+              "officialHoursPerUnit": 5.333333,
+              "helperHoursPerUnit": 10.666667,
+              "defaultOfficials": 1,
+              "defaultHelpers": 2,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R04.01.004",
+              "name": "Rigidización estructural exterior con placas OSB 11,1 mm (junta 3 mm)",
+              "unitOfMeasure": "m2",
+              "laborTrade": "CARPINTERIA_MADERA",
+              "crewComposition": "1 Oficial Carpintero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.42,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Patrón de clavado estructural perimetral e interno según cálculo de viento/sismo.",
+              "requiredEquipmentNotes": "Clavadora neumática, sierra circular, separadores",
+              "officialHoursPerUnit": 0.21,
+              "helperHoursPerUnit": 0.21,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": [
+                {
+                  "predecessorItemCode": "R04.01.001",
+                  "dependencyType": "FS",
+                  "lagDays": 0
+                }
+              ]
+            },
+            {
+              "code": "R04.01.005",
+              "name": "Diagonales de arriostramiento y anclajes metálicos Hold-Down para madera",
+              "unitOfMeasure": "u",
+              "laborTrade": "CARPINTERIA_MADERA",
+              "crewComposition": "1 Oficial Carpintero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.65,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Fijación con tirafondos estructurales calibrados según plano de ingeniería.",
+              "requiredEquipmentNotes": "Atornilladora de impacto, rotomartillo",
+              "officialHoursPerUnit": 0.325,
+              "helperHoursPerUnit": 0.325,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R05",
+      "name": "ESTRUCTURA DE CUBIERTA Y TECHOS DE MADERA",
+      "sortOrder": 5,
+      "subChapters": [
+        {
+          "code": "R05.01",
+          "name": "Cabriadas, Cabios y Cubierta",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R05.01.001",
+              "name": "Cabriadas de madera industrializadas con placas dentadas o bulonadas",
+              "unitOfMeasure": "m2",
+              "laborTrade": "CARPINTERIA_MADERA",
+              "crewComposition": "1 Oficial Carpintero + 2 Ayudantes",
+              "standardLaborHoursPerUnit": 1.3,
+              "laborConditioningFactor": 1.15,
+              "laborConditioningNotes": "Izaje en altura y arriostramiento lateral provisorio y definitivo obligatorio.",
+              "requiredEquipmentNotes": "Andamios, línea de vida, pluma/aparejo, clavadora",
+              "officialHoursPerUnit": 0.433333,
+              "helperHoursPerUnit": 0.866667,
+              "defaultOfficials": 1,
+              "defaultHelpers": 2,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R05.01.002",
+              "name": "Techo inclinado con cabios a la vista, machimbre 3/4\" y listonado",
+              "unitOfMeasure": "m2",
+              "laborTrade": "CARPINTERIA_MADERA",
+              "crewComposition": "1 Oficial Carpintero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.75,
+              "laborConditioningFactor": 1.15,
+              "laborConditioningNotes": "Trabajo en altura; madera tratada y lijada previa a colocación para vista interior.",
+              "requiredEquipmentNotes": "Andamios, arnés, ingletadora, clavadora",
+              "officialHoursPerUnit": 0.875,
+              "helperHoursPerUnit": 0.875,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R05.01.003",
+              "name": "Cubierta de chapa galvanizada/prepintada cal. 25 sobre clavadores de madera",
+              "unitOfMeasure": "m2",
+              "laborTrade": "CUBIERTAS_ZINGUERIA",
+              "crewComposition": "1 Oficial Techista + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.85,
+              "laborConditioningFactor": 1.15,
+              "laborConditioningNotes": "Trabajo en altura con pendiente; incluye membrana bajo techo y fijaciones EPDM.",
+              "requiredEquipmentNotes": "Arnés, atornilladora, andamios",
+              "officialHoursPerUnit": 0.425,
+              "helperHoursPerUnit": 0.425,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R05.01.004",
+              "name": "Cubierta de tejas cerámicas o tejuelas asfálticas sobre sustrato OSB",
+              "unitOfMeasure": "m2",
+              "laborTrade": "CUBIERTAS_ZINGUERIA",
+              "crewComposition": "1 Oficial Techista + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.55,
+              "laborConditioningFactor": 1.15,
+              "laborConditioningNotes": "Verificación de pendiente mínima, membrana impermeable y solapes contra viento.",
+              "requiredEquipmentNotes": "Arnés, clavadora de tejuelas, andamios",
+              "officialHoursPerUnit": 0.775,
+              "helperHoursPerUnit": 0.775,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R05.01.005",
+              "name": "Zinguería perimetral (canaletas, babetas, cumbreras y cenefas)",
+              "unitOfMeasure": "m",
+              "laborTrade": "CUBIERTAS_ZINGUERIA",
+              "crewComposition": "1 Oficial Zinguero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.7,
+              "laborConditioningFactor": 1.15,
+              "laborConditioningNotes": "Sellado estanco en encuentros con madera para impedir infiltración capilar.",
+              "requiredEquipmentNotes": "Remachadora, tijera chapa, pistola sellador",
+              "officialHoursPerUnit": 0.35,
+              "helperHoursPerUnit": 0.35,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R06",
+      "name": "BARRERAS Y AISLACIONES TERMOACÚSTICAS",
+      "sortOrder": 6,
+      "subChapters": [
+        {
+          "code": "R06.01",
+          "name": "Envolvente Higrotérmica",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R06.01.001",
+              "name": "Membrana hidrófuga respirable (barrera de agua y viento) en muros y cubierta",
+              "unitOfMeasure": "m2",
+              "laborTrade": "CARPINTERIA_MADERA",
+              "crewComposition": "1 Oficial + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.22,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Indispensable que sea permeable al vapor para permitir secado de la madera.",
+              "requiredEquipmentNotes": "Engrapadora, cinta acrílica selladora",
+              "officialHoursPerUnit": 0.11,
+              "helperHoursPerUnit": 0.11,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R06.01.002",
+              "name": "Barrera de vapor interior continua (film polietileno 200 micrones)",
+              "unitOfMeasure": "m2",
+              "laborTrade": "OBRA_SECA",
+              "crewComposition": "1 Oficial + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.18,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Sellado de juntas y cajas eléctricas para evitar condensación intersticial en madera.",
+              "requiredEquipmentNotes": "Cinta selladora, engrapadora",
+              "officialHoursPerUnit": 0.09,
+              "helperHoursPerUnit": 0.09,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R06.01.003",
+              "name": "Aislación térmica en cavidad de muros y cubierta (lana de vidrio / celulosa / fibra madera)",
+              "unitOfMeasure": "m2",
+              "laborTrade": "OBRA_SECA",
+              "crewComposition": "1 Oficial + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.3,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Colocación uniforme sin puentes térmicos ni compresión del aislante.",
+              "requiredEquipmentNotes": "Cuchillo aislante, EPP respiratorio",
+              "officialHoursPerUnit": 0.15,
+              "helperHoursPerUnit": 0.15,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R07",
+      "name": "CERRAMIENTOS Y REVESTIMIENTOS EXTERIORES",
+      "sortOrder": 7,
+      "subChapters": [
+        {
+          "code": "R07.01",
+          "name": "Fachadas Ventiladas y Revestimientos",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R07.01.001",
+              "name": "Revestimiento exterior en siding de madera tratada (eucalipto/pino/lapacho) sobre cámara ventilada",
+              "unitOfMeasure": "m2",
+              "laborTrade": "CARPINTERIA_MADERA",
+              "crewComposition": "1 Oficial Carpintero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.35,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Listón portante vertical de 1\" para ventilación posterior y tornillería inoxidable.",
+              "requiredEquipmentNotes": "Ingletadora, atornilladora, nivel láser, andamios",
+              "officialHoursPerUnit": 0.675,
+              "helperHoursPerUnit": 0.675,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R07.01.002",
+              "name": "Revestimiento exterior con placa cementicia o siding fibrocemento",
+              "unitOfMeasure": "m2",
+              "laborTrade": "OBRA_SECA",
+              "crewComposition": "1 Oficial Montador + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.25,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Cámara ventilada, malla anti-insectos en zócalo y sellado elástico de juntas.",
+              "requiredEquipmentNotes": "Sierra con disco fibrocemento, atornilladora, andamios",
+              "officialHoursPerUnit": 0.625,
+              "helperHoursPerUnit": 0.625,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R07.01.003",
+              "name": "Fachada exterior con sistema EIFS sobre OSB y barrera hidrófuga",
+              "unitOfMeasure": "m2",
+              "laborTrade": "REVOQUES_YESERIA",
+              "crewComposition": "1 Oficial Especializado EIFS + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.7,
+              "laborConditioningFactor": 1.15,
+              "laborConditioningNotes": "Exige barrera drenante y fijación mecánica a bastidor de madera sin atrapar humedad.",
+              "requiredEquipmentNotes": "Andamios, llana, mezcladora",
+              "officialHoursPerUnit": 0.85,
+              "helperHoursPerUnit": 0.85,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 3,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R07.01.004",
+              "name": "Fachada combinada con chapa acanalada / sinusoidal negra o prepintada",
+              "unitOfMeasure": "m2",
+              "laborTrade": "CUBIERTAS_ZINGUERIA",
+              "crewComposition": "1 Oficial Montador + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.95,
+              "laborConditioningFactor": 1.15,
+              "laborConditioningNotes": "Listonado nivelado, remates de zinguería y tornillería con arandela EPDM.",
+              "requiredEquipmentNotes": "Andamios, atornilladora, tijera chapa",
+              "officialHoursPerUnit": 0.475,
+              "helperHoursPerUnit": 0.475,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R08",
+      "name": "REVESTIMIENTOS INTERIORES Y CIELORRASOS",
+      "sortOrder": 8,
+      "subChapters": [
+        {
+          "code": "R08.01",
+          "name": "Terminaciones Interiores",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R08.01.001",
+              "name": "Revestimiento interior en machimbre cepillado / tablas de madera",
+              "unitOfMeasure": "m2",
+              "laborTrade": "CARPINTERIA_MADERA",
+              "crewComposition": "1 Oficial Carpintero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.2,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Aclimatación previa de la madera 72 hs en obra antes de clavar.",
+              "requiredEquipmentNotes": "Ingletadora, clavadora brad, nivel láser",
+              "officialHoursPerUnit": 0.6,
+              "helperHoursPerUnit": 0.6,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R08.01.002",
+              "name": "Emplacado interior en placa de yeso 12,5 mm (STD / RH en zonas húmedas) con masillado Q3",
+              "unitOfMeasure": "m2",
+              "laborTrade": "OBRA_SECA",
+              "crewComposition": "1 Oficial Durlockero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.85,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Colocación sobre listonado/perfilería omega para independizar movimientos de la madera.",
+              "requiredEquipmentNotes": "Atornilladora, espátulas, lijadora",
+              "officialHoursPerUnit": 0.425,
+              "helperHoursPerUnit": 0.425,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 2,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R08.01.003",
+              "name": "Cielorraso interior en madera machimbrada o paneles acústicos listonados",
+              "unitOfMeasure": "m2",
+              "laborTrade": "CARPINTERIA_MADERA",
+              "crewComposition": "1 Oficial Carpintero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.4,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Trabajo sobre cabeza con previsión de pases eléctricos y artefactos embutidos.",
+              "requiredEquipmentNotes": "Andamios, ingletadora, clavadora, nivel láser",
+              "officialHoursPerUnit": 0.7,
+              "helperHoursPerUnit": 0.7,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R08.01.004",
+              "name": "Revestimiento cerámico / porcelanato en baños y cocina sobre placa cementicia/RH",
+              "unitOfMeasure": "m2",
+              "laborTrade": "PISOS_REVESTIMIENTOS",
+              "crewComposition": "1 Oficial Colocador + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.6,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Impermeabilización líquida continua en zona húmeda y adhesivo flexible C2TE.",
+              "requiredEquipmentNotes": "Cortadora porcelanato, llana dentada, nivel",
+              "officialHoursPerUnit": 0.8,
+              "helperHoursPerUnit": 0.8,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 2,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R09",
+      "name": "PISOS, DECKS Y GALERÍAS",
+      "sortOrder": 9,
+      "subChapters": [
+        {
+          "code": "R09.01",
+          "name": "Pisos Interiores y Exteriores de Madera",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R09.01.001",
+              "name": "Piso interior entablonado de madera maciza (eucalipto/lapacho/guayubira) con pulido e hidrolaqueado",
+              "unitOfMeasure": "m2",
+              "laborTrade": "CARPINTERIA_MADERA",
+              "crewComposition": "1 Oficial Pisero Carpintero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 2.1,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Humedad de madera equilibrada al ambiente, fijación oculta, pulido en 3 granos y 3 manos de laca.",
+              "requiredEquipmentNotes": "Clavadora pisos, pulidora de banda/rotativa, aspiradora",
+              "officialHoursPerUnit": 1.05,
+              "helperHoursPerUnit": 1.05,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R09.01.002",
+              "name": "Piso interior vinílico SPC / ingeniería flotante sobre sustrato rígido",
+              "unitOfMeasure": "m2",
+              "laborTrade": "PISOS_REVESTIMIENTOS",
+              "crewComposition": "1 Oficial Colocador + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.65,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Control de planicidad de placas OSB/fenólico y manta acústica.",
+              "requiredEquipmentNotes": "Ingletadora, separadores, mazo",
+              "officialHoursPerUnit": 0.325,
+              "helperHoursPerUnit": 0.325,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R09.01.003",
+              "name": "Deck exterior en madera dura (lapacho/quebracho/pino impregnado) sobre bastidor",
+              "unitOfMeasure": "m2",
+              "laborTrade": "CARPINTERIA_MADERA",
+              "crewComposition": "1 Oficial Carpintero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.85,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Separación uniforme 5–6 mm entre tablas para drenaje y tornillería inoxidable/revestida.",
+              "requiredEquipmentNotes": "Ingletadora, atornilladora, separadores, nivel",
+              "officialHoursPerUnit": 0.925,
+              "helperHoursPerUnit": 0.925,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R09.01.004",
+              "name": "Zócalos y contramarcos de madera cepillada",
+              "unitOfMeasure": "m",
+              "laborTrade": "CARPINTERIA_MADERA",
+              "crewComposition": "1 Oficial Carpintero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.4,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Cortes a 45° en encuentros y masillado de cabezas de clavos.",
+              "requiredEquipmentNotes": "Ingletadora, clavadora fina",
+              "officialHoursPerUnit": 0.2,
+              "helperHoursPerUnit": 0.2,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R10",
+      "name": "CARPINTERÍAS Y VIDRIOS",
+      "sortOrder": 10,
+      "subChapters": [
+        {
+          "code": "R10.01",
+          "name": "Aberturas",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R10.01.001",
+              "name": "Ventanas y puertas-ventana de madera maciza/laminada con DVH",
+              "unitOfMeasure": "m2",
+              "laborTrade": "CARPINTERIA_ABERTURAS",
+              "crewComposition": "1 Oficial Carpintero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.85,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Premarco nivelado, sellado elástico perimetral, goterón superior y regulación de herrajes.",
+              "requiredEquipmentNotes": "Nivel láser, atornilladora, pistola sellador",
+              "officialHoursPerUnit": 1.0175,
+              "helperHoursPerUnit": 0.8325,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R10.01.002",
+              "name": "Ventanas y paños fijos de aluminio o PVC con DVH",
+              "unitOfMeasure": "m2",
+              "laborTrade": "CARPINTERIA_ABERTURAS",
+              "crewComposition": "1 Oficial Instalador + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.65,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Impermeabilización del antepecho del vano de madera con cinta butílica/membrana.",
+              "requiredEquipmentNotes": "Nivel láser, ventosas, atornilladora",
+              "officialHoursPerUnit": 0.9075,
+              "helperHoursPerUnit": 0.7425,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R10.01.003",
+              "name": "Puertas interiores de madera tablero o placa con marco de madera",
+              "unitOfMeasure": "u",
+              "laborTrade": "CARPINTERIA_ABERTURAS",
+              "crewComposition": "1 Oficial Carpintero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 2.3,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Aplome exacto, bisagras reforzadas y ajuste de cerradura.",
+              "requiredEquipmentNotes": "Nivel, formón/fresadora, atornilladora",
+              "officialHoursPerUnit": 1.265,
+              "helperHoursPerUnit": 1.035,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R10.01.004",
+              "name": "Vidrios de seguridad laminados / templados y espejos",
+              "unitOfMeasure": "m2",
+              "laborTrade": "VIDRIERIA",
+              "crewComposition": "1 Oficial Vidriero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.95,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Manipulación con ventosas y burletes flexibles.",
+              "requiredEquipmentNotes": "Ventosas, EPP anticorte",
+              "officialHoursPerUnit": 0.5225,
+              "helperHoursPerUnit": 0.4275,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R11",
+      "name": "INSTALACIONES ADAPTADAS A CONSTRUCCIÓN EN MADERA",
+      "sortOrder": 11,
+      "subChapters": [
+        {
+          "code": "R11.01",
+          "name": "Instalaciones Eléctricas, Sanitarias y Gas",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R11.01.001",
+              "name": "Acometida, puesta a tierra y tablero eléctrico con protecciones diferenciales/AFDD",
+              "unitOfMeasure": "gl",
+              "laborTrade": "ELECTRICIDAD",
+              "crewComposition": "1 Electricista Matriculado + 1 Ayudante",
+              "standardLaborHoursPerUnit": 16.0,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Estándar reforzado contra falla de arco y cañería ignífuga para construcciones en madera.",
+              "requiredEquipmentNotes": "Instrumental certificado AEA, herramientas aisladas",
+              "officialHoursPerUnit": 8.8,
+              "helperHoursPerUnit": 7.2,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R11.01.002",
+              "name": "Boca eléctrica / iluminación / tomacorriente en bastidor de madera",
+              "unitOfMeasure": "u",
+              "laborTrade": "ELECTRICIDAD",
+              "crewComposition": "1 Electricista Matriculado + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.75,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Perforaciones centradas en tercio medio de montantes y placas metálicas anticlavo.",
+              "requiredEquipmentNotes": "Taladro angular, mecha pala, pasacables",
+              "officialHoursPerUnit": 0.9625,
+              "helperHoursPerUnit": 0.7875,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R11.01.003",
+              "name": "Instalación sanitaria completa (agua fría/caliente termofusión + desagües insonorizados)",
+              "unitOfMeasure": "gl",
+              "laborTrade": "SANITARIA",
+              "crewComposition": "1 Sanitarista Matriculado + 1 Ayudante",
+              "standardLaborHoursPerUnit": 36.0,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Prueba hidráulica obligatoria previa a cierre de cavidades y bandejas/sellado anticondensación.",
+              "requiredEquipmentNotes": "Termofusora, bomba de presión, nivel",
+              "officialHoursPerUnit": 18.0,
+              "helperHoursPerUnit": 18.0,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R11.01.004",
+              "name": "Provisión y colocación de artefactos sanitarios y griferías",
+              "unitOfMeasure": "gl",
+              "laborTrade": "SANITARIA",
+              "crewComposition": "1 Sanitarista Matriculado + 1 Ayudante",
+              "standardLaborHoursPerUnit": 18.0,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Sellado perimetral estanco en todos los encuentros con madera/placas.",
+              "requiredEquipmentNotes": "Llaves, nivel, sellador neutro",
+              "officialHoursPerUnit": 9.0,
+              "helperHoursPerUnit": 9.0,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R11.01.005",
+              "name": "Instalación de gas natural/envasado según norma NAG-200",
+              "unitOfMeasure": "gl",
+              "laborTrade": "GAS_MATRICULADO",
+              "crewComposition": "1 Gasista Matriculado + 1 Ayudante",
+              "standardLaborHoursPerUnit": 22.0,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Pasamuros reglamentarios ventilados, pruebas manométricas e inspección oficial.",
+              "requiredEquipmentNotes": "Termofusora gas, manómetro, detector",
+              "officialHoursPerUnit": 12.1,
+              "helperHoursPerUnit": 9.9,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R11.01.006",
+              "name": "Preinstalación de climatización split / salamandra con conducto doble pared aislado",
+              "unitOfMeasure": "u",
+              "laborTrade": "CLIMATIZACION",
+              "crewComposition": "1 Técnico Especializado + 1 Ayudante",
+              "standardLaborHoursPerUnit": 4.0,
+              "laborConditioningFactor": 1.15,
+              "laborConditioningNotes": "En calefactores a leña exige conducto doble pared aislado y distancia de seguridad a madera.",
+              "requiredEquipmentNotes": "Nivel, bomba vacío, sellador alta temperatura",
+              "officialHoursPerUnit": 2.2,
+              "helperHoursPerUnit": 1.8,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R12",
+      "name": "TRATAMIENTOS PROTECTORES, PINTURAS Y LASURES",
+      "sortOrder": 12,
+      "subChapters": [
+        {
+          "code": "R12.01",
+          "name": "Protección de Maderas y Terminaciones",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R12.01.001",
+              "name": "Tratamiento preventivo insecticida/fungicida e impregnación CCA en obra (cortes)",
+              "unitOfMeasure": "m2",
+              "laborTrade": "PINTURA",
+              "crewComposition": "1 Oficial Pintor + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.35,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Aplicación obligatoria en todos los cortes y perforaciones realizadas en obra.",
+              "requiredEquipmentNotes": "Pinceles, pulverizador, EPP químico",
+              "officialHoursPerUnit": 0.175,
+              "helperHoursPerUnit": 0.175,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 2,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R12.01.002",
+              "name": "Protector lasur microporoso exterior / aceite para decks (3 manos)",
+              "unitOfMeasure": "m2",
+              "laborTrade": "PINTURA",
+              "crewComposition": "1 Oficial Pintor + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.65,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Lijado suave entre manos; no aplicar sobre madera húmeda ni bajo sol fuerte.",
+              "requiredEquipmentNotes": "Lijadora orbital, pinceles/rodillos, andamios",
+              "officialHoursPerUnit": 0.325,
+              "helperHoursPerUnit": 0.325,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 2,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R12.01.003",
+              "name": "Barniz/hidrolaca satinada en maderas interiores y cielorrasos",
+              "unitOfMeasure": "m2",
+              "laborTrade": "PINTURA",
+              "crewComposition": "1 Oficial Pintor + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.6,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Despolvado estricto y 3 manos con lijado fino intermedio.",
+              "requiredEquipmentNotes": "Lijadora orbital, pinceles/pistola",
+              "officialHoursPerUnit": 0.3,
+              "helperHoursPerUnit": 0.3,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 2,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R12.01.004",
+              "name": "Tratamiento retardante ignífugo en maderas estructurales vistas",
+              "unitOfMeasure": "m2",
+              "laborTrade": "PINTURA",
+              "crewComposition": "1 Oficial Especializado + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.7,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Cumplimiento de dosis certificada por m² según ficha técnica del fabricante.",
+              "requiredEquipmentNotes": "Pulverizador/airless, EPP",
+              "officialHoursPerUnit": 0.35,
+              "helperHoursPerUnit": 0.35,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 2,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R12.01.005",
+              "name": "Pintura látex interior en muros de placa de yeso",
+              "unitOfMeasure": "m2",
+              "laborTrade": "PINTURA",
+              "crewComposition": "1 Oficial Pintor + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.45,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Fijador sellador + 2 manos cubritivas.",
+              "requiredEquipmentNotes": "Rodillos, cobertores",
+              "officialHoursPerUnit": 0.225,
+              "helperHoursPerUnit": 0.225,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 2,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R13",
+      "name": "EQUIPAMIENTO",
+      "sortOrder": 13,
+      "subChapters": [
+        {
+          "code": "R13.01",
+          "name": "Equipamiento Fijo y Exterior de Madera",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R13.01.001",
+              "name": "Escalera de madera maciza/laminada con baranda y pasamanos",
+              "unitOfMeasure": "gl",
+              "laborTrade": "CARPINTERIA_MADERA",
+              "crewComposition": "1 Oficial Carpintero Especializado + 1 Ayudante",
+              "standardLaborHoursPerUnit": 30.0,
+              "laborConditioningFactor": 1.15,
+              "laborConditioningNotes": "Replanteo exacto de alzadas/pedadas, ensambles encolados/abulonados y lijado fino.",
+              "requiredEquipmentNotes": "Fresadora, ingletadora, nivel láser, sargentos",
+              "officialHoursPerUnit": 15.0,
+              "helperHoursPerUnit": 15.0,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R13.01.002",
+              "name": "Pérgola / galería de madera cepillada o laminada con cobertura liviana",
+              "unitOfMeasure": "m2",
+              "laborTrade": "CARPINTERIA_MADERA",
+              "crewComposition": "1 Oficial Carpintero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 2.0,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Bases metálicas separadas del piso, vigas arriostradas y terminación lasur.",
+              "requiredEquipmentNotes": "Ingletadora, atornilladora, andamios",
+              "officialHoursPerUnit": 1.0,
+              "helperHoursPerUnit": 1.0,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R13.01.003",
+              "name": "Amoblamiento de cocina en madera / melamina (bajo mesada y alacenas)",
+              "unitOfMeasure": "m",
+              "laborTrade": "MOBILIARIO_EQUIPAMIENTO",
+              "crewComposition": "1 Oficial Carpintero Instalador + 1 Ayudante",
+              "standardLaborHoursPerUnit": 3.4,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Nivelación y fijación a montantes estructurales de madera.",
+              "requiredEquipmentNotes": "Nivel láser, atornilladora, sierra inmersión",
+              "officialHoursPerUnit": 1.87,
+              "helperHoursPerUnit": 1.53,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R13.01.004",
+              "name": "Placares y vestidores a medida con frentes en madera/melamina",
+              "unitOfMeasure": "m2",
+              "laborTrade": "MOBILIARIO_EQUIPAMIENTO",
+              "crewComposition": "1 Oficial Carpintero Instalador + 1 Ayudante",
+              "standardLaborHoursPerUnit": 2.8,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Ajuste milimétrico a muros y regulación de guías/bisagras.",
+              "requiredEquipmentNotes": "Atornilladora, nivel láser",
+              "officialHoursPerUnit": 1.54,
+              "helperHoursPerUnit": 1.26,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R14",
+      "name": "VARIOS Y LIMPIEZA FINAL",
+      "sortOrder": 14,
+      "subChapters": [
+        {
+          "code": "R14.01",
+          "name": "Terminación y Entrega",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R14.01.001",
+              "name": "Sellados exteriores, regulación final de herrajes y retoques",
+              "unitOfMeasure": "gl",
+              "laborTrade": "CARPINTERIA_MADERA",
+              "crewComposition": "1 Oficial Carpintero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 10.0,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Inspección de juntas expuestas a lluvia y funcionamiento de hojas.",
+              "requiredEquipmentNotes": "Pistola sellador, herramientas de ajuste",
+              "officialHoursPerUnit": 5.0,
+              "helperHoursPerUnit": 5.0,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R14.01.002",
+              "name": "Limpieza periódica y limpieza fina final de obra",
+              "unitOfMeasure": "gl",
+              "laborTrade": "LIMPIEZA_VARIOS",
+              "crewComposition": "2 Ayudantes",
+              "standardLaborHoursPerUnit": 18.0,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Retiro de aserrín/viruta, limpieza de vidrios y pisos terminados.",
+              "requiredEquipmentNotes": "Aspiradora industrial, elementos de limpieza",
+              "officialHoursPerUnit": 0.0,
+              "helperHoursPerUnit": 18.0,
+              "defaultOfficials": 0,
+              "defaultHelpers": 2,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manual de Construcción con Madera INTI-CITEMA / FAIMA Argentina / CYPE Generador de Precios Argentina",
+              "defaultItemPredecessors": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "schedulingDefaults": {
+    "workdayHours": 8.0,
+    "includeSaturdays": false,
+    "roundingPolicy": "CEILING_WHOLE_WORKING_DAY",
+    "allowHalfDays": false,
+    "laborFormula": "BOTTLENECK_MAX_OFFICIAL_HELPER"
+  },
+  "chapterDependencies": [
+    {
+      "chapterCode": "R02",
+      "predecessorChapterCode": "R01",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Limpieza, acopio seco y replanteo previos a fundaciones."
+    },
+    {
+      "chapterCode": "R03",
+      "predecessorChapterCode": "R02",
+      "dependencyType": "FS",
+      "lagDays": 7,
+      "reason": "Curado mínimo de pilotes/platea H°A° y colocación de barrera hidrófuga."
+    },
+    {
+      "chapterCode": "R04",
+      "predecessorChapterCode": "R03",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Plataforma y diafragma de piso nivelados para erguir bastidores Wood Frame."
+    },
+    {
+      "chapterCode": "R05",
+      "predecessorChapterCode": "R04",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Bastidores y rigidización OSB completos para apoyar cabriadas y techos."
+    },
+    {
+      "chapterCode": "R06",
+      "predecessorChapterCode": "R05",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Cubierta cerrada imprescindible para mantener humedad de madera <18 % antes de aislar."
+    },
+    {
+      "chapterCode": "R10",
+      "predecessorChapterCode": "R04",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Vanos de madera aplomados."
+    },
+    {
+      "chapterCode": "R10",
+      "predecessorChapterCode": "R06",
+      "dependencyType": "SS",
+      "lagDays": 1,
+      "reason": "Encuentro estanco de membrana hidrófuga respirable en vanos."
+    },
+    {
+      "chapterCode": "R07",
+      "predecessorChapterCode": "R06",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Membrana hidrófuga instalada previo a fachada ventilada."
+    },
+    {
+      "chapterCode": "R07",
+      "predecessorChapterCode": "R10",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Aberturas instaladas para remates de siding y goterones."
+    },
+    {
+      "chapterCode": "R11",
+      "predecessorChapterCode": "R05",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Obra bajo techo para tendido de instalaciones adaptadas a madera."
+    },
+    {
+      "chapterCode": "R08",
+      "predecessorChapterCode": "R06",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Aislación y barrera de vapor terminadas."
+    },
+    {
+      "chapterCode": "R08",
+      "predecessorChapterCode": "R11",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Pruebas de instalaciones aprobadas antes de cerrar cavidades interiores."
+    },
+    {
+      "chapterCode": "R09",
+      "predecessorChapterCode": "R07",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Envolvente exterior cerrada."
+    },
+    {
+      "chapterCode": "R09",
+      "predecessorChapterCode": "R08",
+      "dependencyType": "FS",
+      "lagDays": 2,
+      "reason": "Revestimientos interiores completos y ambiente seco para aclimatar pisos de madera."
+    },
+    {
+      "chapterCode": "R12",
+      "predecessorChapterCode": "R07",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Revestimientos exteriores listos para protección con lasur."
+    },
+    {
+      "chapterCode": "R12",
+      "predecessorChapterCode": "R08",
+      "dependencyType": "FS",
+      "lagDays": 2,
+      "reason": "Secado de masillado interior previo a pintura/barniz."
+    },
+    {
+      "chapterCode": "R12",
+      "predecessorChapterCode": "R09",
+      "dependencyType": "FS",
+      "lagDays": 2,
+      "reason": "Pisos y decks instalados y lijados previo a hidrolaca/aceite."
+    },
+    {
+      "chapterCode": "R13",
+      "predecessorChapterCode": "R09",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Pisos terminados para replanteo de escalera y amoblamientos."
+    },
+    {
+      "chapterCode": "R13",
+      "predecessorChapterCode": "R12",
+      "dependencyType": "FS",
+      "lagDays": 2,
+      "reason": "Secado de pinturas y lasures antes de instalar mobiliario."
+    },
+    {
+      "chapterCode": "R14",
+      "predecessorChapterCode": "R12",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Tratamientos protectores terminados antes de limpieza final."
+    },
+    {
+      "chapterCode": "R14",
+      "predecessorChapterCode": "R13",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Equipamiento completo previo a entrega."
+    }
+  ]
+}

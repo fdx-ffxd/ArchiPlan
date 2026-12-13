@@ -1,0 +1,20 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.rowTwo {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: end;
+  gap: var(--space-3) var(--space-4);
+}
+
+.errorBox {
+  padding: var(--space-3);
+  border: 1px solid var(--accent-dark);
+  border-left: 3px solid var(--accent-dark);
+  background-color: var(--bg-surface);
+  font-size: var(--text-sm);
+}

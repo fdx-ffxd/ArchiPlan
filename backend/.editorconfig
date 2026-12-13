@@ -1,0 +1,25 @@
+root = true
+
+[*.cs]
+charset = utf-8
+indent_style = space
+indent_size = 4
+end_of_line = lf
+insert_final_newline = true
+
+# Anti-zombie code diagnostics enforced as build errors
+dotnet_diagnostic.IDE0005.severity = error
+dotnet_diagnostic.IDE0051.severity = error
+dotnet_diagnostic.IDE0052.severity = error
+dotnet_diagnostic.CS0168.severity = error
+dotnet_diagnostic.CS0219.severity = error
+
+# Allow xUnit test method naming convention (Method_Scenario_Expected) and public test classes
+[tests/**.cs]
+dotnet_diagnostic.CA1707.severity = none
+dotnet_diagnostic.CA1515.severity = none
+dotnet_diagnostic.CA2007.severity = none
+
+# EF Core generated migrations emit inline string[] arrays for composite index definitions
+[**/Migrations/*.cs]
+dotnet_diagnostic.CA1861.severity = none

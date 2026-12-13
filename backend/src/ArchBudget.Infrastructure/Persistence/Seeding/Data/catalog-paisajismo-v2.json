@@ -1,0 +1,1418 @@
+{
+  "schemaVersion": "3.0-catalog-scheduling",
+  "includesPrices": false,
+  "template": {
+    "code": "PAISAJISMO",
+    "name": "Paisajismo y Exteriores",
+    "description": "Catálogo estructural y de tiempos normalizados (11 rubros, 15 subrubros, 53 ítems) con rendimientos Oficial/Ayudante (jornada 8 h), cuadrilla recomendada, tiempos técnicos de espera y 20 reglas de precedencia constructiva (PAISAJISMO), sin precios base."
+  },
+  "chapters": [
+    {
+      "code": "R01",
+      "name": "RELEVAMIENTO, LIMPIEZA Y PREPARACIÓN DEL PREDIO",
+      "sortOrder": 1,
+      "subChapters": [
+        {
+          "code": "R01.01",
+          "name": "Despeje y Saneamiento Vegetal",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R01.01.001",
+              "name": "Relevamiento planialtimétrico, replanteo de áreas verdes y zonificación",
+              "unitOfMeasure": "m2",
+              "laborTrade": "PAISAJISMO_JARDINERIA",
+              "crewComposition": "1 Paisajista / Oficial + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.08,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Marcación de niveles de escurrimiento, áreas de plantación, senderos y trazas de riego.",
+              "requiredEquipmentNotes": "Nivel óptico/láser, estacas, cal/aerosol marcador",
+              "officialHoursPerUnit": 0.036,
+              "helperHoursPerUnit": 0.044,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R01.01.002",
+              "name": "Desmalezado intensivo y limpieza superficial de predio",
+              "unitOfMeasure": "m2",
+              "laborTrade": "PAISAJISMO_JARDINERIA",
+              "crewComposition": "2 Ayudantes",
+              "standardLaborHoursPerUnit": 0.14,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Retiro de residuos orgánicos y malezas de raíz; evitar contaminación con escombros.",
+              "requiredEquipmentNotes": "Desmalezadoras, rastrillos, contenedor",
+              "officialHoursPerUnit": 0.0,
+              "helperHoursPerUnit": 0.14,
+              "defaultOfficials": 0,
+              "defaultHelpers": 2,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R01.01.003",
+              "name": "Extracción de árboles secos/indeseados y destronque con retiro de raíces",
+              "unitOfMeasure": "u",
+              "laborTrade": "PAISAJISMO_JARDINERIA",
+              "crewComposition": "1 Oficial Podador + 2 Ayudantes",
+              "standardLaborHoursPerUnit": 4.5,
+              "laborConditioningFactor": 1.25,
+              "laborConditioningNotes": "Trabajo riesgoso cerca de tendidos o medianeras; requiere poda en altura controlada.",
+              "requiredEquipmentNotes": "Motosierra, destroncadora, arnés, sogas, chipper/volquete",
+              "officialHoursPerUnit": 1.5,
+              "helperHoursPerUnit": 3.0,
+              "defaultOfficials": 1,
+              "defaultHelpers": 2,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R01.01.004",
+              "name": "Poda de formación, raleo o elevación de copa de ejemplares existentes",
+              "unitOfMeasure": "u",
+              "laborTrade": "PAISAJISMO_JARDINERIA",
+              "crewComposition": "1 Oficial Podador Especializado + 1 Ayudante",
+              "standardLaborHoursPerUnit": 2.2,
+              "laborConditioningFactor": 1.15,
+              "laborConditioningNotes": "Condicionado por estación del año (reposo vegetativo) y altura de copa.",
+              "requiredEquipmentNotes": "Motosierra de altura, tijerón, escalera/arnés, cicatrizante",
+              "officialHoursPerUnit": 0.99,
+              "helperHoursPerUnit": 1.21,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R02",
+      "name": "MOVIMIENTO DE SUELOS, DRENAJES Y SUSTRATOS",
+      "sortOrder": 2,
+      "subChapters": [
+        {
+          "code": "R02.01",
+          "name": "Nivelación y Drenaje",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R02.01.001",
+              "name": "Movimiento de suelo, perfilado de taludes y nivelación fina de pendientes",
+              "unitOfMeasure": "m2",
+              "laborTrade": "MOVIMIENTO_SUELOS",
+              "crewComposition": "1 Maquinista + 1 Oficial Paisajista",
+              "standardLaborHoursPerUnit": 0.22,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Pendiente mínima 1–2 % alejando escorrentía de edificaciones y veredas.",
+              "requiredEquipmentNotes": "Minicargadora, nivel óptico, rastrillos niveladores",
+              "officialHoursPerUnit": 0.22,
+              "helperHoursPerUnit": 0.0,
+              "defaultOfficials": 2,
+              "defaultHelpers": 0,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R02.01.002",
+              "name": "Drenaje francés subsuperficial (zanja, geotextil, caño perforado y piedra partida)",
+              "unitOfMeasure": "m",
+              "laborTrade": "MOVIMIENTO_SUELOS",
+              "crewComposition": "1 Oficial + 2 Ayudantes",
+              "standardLaborHoursPerUnit": 1.35,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Verificación estricta de pendiente continua hacia cámara o descarga pluvial.",
+              "requiredEquipmentNotes": "Zanjadora/palas, nivel óptico, geotextil",
+              "officialHoursPerUnit": 0.45,
+              "helperHoursPerUnit": 0.9,
+              "defaultOfficials": 1,
+              "defaultHelpers": 2,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R02.01.003",
+              "name": "Roturado / aireación profunda de suelo compactado (motocultivador)",
+              "unitOfMeasure": "m2",
+              "laborTrade": "PAISAJISMO_JARDINERIA",
+              "crewComposition": "1 Oficial Jardinero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.12,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Descompactación de suelo de obra hasta 20 cm de profundidad.",
+              "requiredEquipmentNotes": "Motocultivador, palas, rastrillos",
+              "officialHoursPerUnit": 0.054,
+              "helperHoursPerUnit": 0.066,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            }
+          ]
+        },
+        {
+          "code": "R02.02",
+          "name": "Tierra Negra, Sustratos y Enmiendas",
+          "sortOrder": 2,
+          "items": [
+            {
+              "code": "R02.02.001",
+              "name": "Provisión, distribución y nivelado de tierra negra zarandeada (e=10 cm)",
+              "unitOfMeasure": "m3",
+              "laborTrade": "PAISAJISMO_JARDINERIA",
+              "crewComposition": "1 Oficial + 2 Ayudantes",
+              "standardLaborHoursPerUnit": 1.4,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Acarreo manual cuando no ingresa minicargadora; compactación leve con rolo.",
+              "requiredEquipmentNotes": "Minicargadora/carretillas, rastrillos, rolo de jardín",
+              "officialHoursPerUnit": 0.466667,
+              "helperHoursPerUnit": 0.933333,
+              "defaultOfficials": 1,
+              "defaultHelpers": 2,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": [
+                {
+                  "predecessorItemCode": "R02.01.001",
+                  "dependencyType": "FS",
+                  "lagDays": 0
+                },
+                {
+                  "predecessorItemCode": "R02.01.002",
+                  "dependencyType": "FS",
+                  "lagDays": 0
+                }
+              ]
+            },
+            {
+              "code": "R02.02.002",
+              "name": "Preparación de sustrato mejorado para canteros (compost, turba, perlita/arena)",
+              "unitOfMeasure": "m3",
+              "laborTrade": "PAISAJISMO_JARDINERIA",
+              "crewComposition": "1 Oficial Jardinero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.8,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Dosificación según pH y requerimiento drenante de especies proyectadas.",
+              "requiredEquipmentNotes": "Palas, mezcladora manual, carretilla",
+              "officialHoursPerUnit": 0.81,
+              "helperHoursPerUnit": 0.99,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": [
+                {
+                  "predecessorItemCode": "R02.01.001",
+                  "dependencyType": "FS",
+                  "lagDays": 0
+                },
+                {
+                  "predecessorItemCode": "R02.01.002",
+                  "dependencyType": "FS",
+                  "lagDays": 0
+                }
+              ]
+            },
+            {
+              "code": "R02.02.003",
+              "name": "Enmienda calcárea/orgánica y fertilización de fondo pre-plantación",
+              "unitOfMeasure": "m2",
+              "laborTrade": "PAISAJISMO_JARDINERIA",
+              "crewComposition": "1 Oficial Jardinero",
+              "standardLaborHoursPerUnit": 0.06,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Incorporación homogénea previa a colocación de césped o canteros.",
+              "requiredEquipmentNotes": "Esparcidora, rastrillo",
+              "officialHoursPerUnit": 0.06,
+              "helperHoursPerUnit": 0.0,
+              "defaultOfficials": 1,
+              "defaultHelpers": 0,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": [
+                {
+                  "predecessorItemCode": "R02.01.001",
+                  "dependencyType": "FS",
+                  "lagDays": 0
+                },
+                {
+                  "predecessorItemCode": "R02.01.002",
+                  "dependencyType": "FS",
+                  "lagDays": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R03",
+      "name": "OBRA CIVIL EXTERIOR, SENDEROS Y BORDES",
+      "sortOrder": 3,
+      "subChapters": [
+        {
+          "code": "R03.01",
+          "name": "Solados y Caminerías Exteriores",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R03.01.001",
+              "name": "Sendero peatonal de adoquines intertrabados sobre cama de arena compactada",
+              "unitOfMeasure": "m2",
+              "laborTrade": "PISOS_REVESTIMIENTOS",
+              "crewComposition": "1 Oficial Colocador + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.65,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Compactación de sub-base, cordón de contención lateral y vibrocompactado con arena fina.",
+              "requiredEquipmentNotes": "Placa vibrocompactadora, cortadora, nivel óptico",
+              "officialHoursPerUnit": 0.825,
+              "helperHoursPerUnit": 0.825,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R03.01.002",
+              "name": "Solado exterior en pórfido patagónico / laja natural con junta tomada",
+              "unitOfMeasure": "m2",
+              "laborTrade": "PISOS_REVESTIMIENTOS",
+              "crewComposition": "1 Oficial Colocador Especializado + 1 Ayudante",
+              "standardLaborHoursPerUnit": 2.1,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Selección de espesores, contrapiso drenante/hormigón y pendiente pluvial.",
+              "requiredEquipmentNotes": "Hormigonera, cortadora disco diamante, nivel",
+              "officialHoursPerUnit": 1.05,
+              "helperHoursPerUnit": 1.05,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 3,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R03.01.003",
+              "name": "Pasos japoneses / lajas o losetas premoldeadas asentadas en césped/grava",
+              "unitOfMeasure": "u",
+              "laborTrade": "PAISAJISMO_JARDINERIA",
+              "crewComposition": "1 Oficial + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.45,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Asentamiento firme sobre cama de arena/mortero a cota exacta para paso de cortadora.",
+              "requiredEquipmentNotes": "Nivel, mazo de goma, palas",
+              "officialHoursPerUnit": 0.2025,
+              "helperHoursPerUnit": 0.2475,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R03.01.004",
+              "name": "Sendero drenante en grava/piedra partida estabilizada con geoceldas y geotextil",
+              "unitOfMeasure": "m2",
+              "laborTrade": "PAISAJISMO_JARDINERIA",
+              "crewComposition": "1 Oficial + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.65,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Exige borde contenedor rígido y compactación leve.",
+              "requiredEquipmentNotes": "Compactadora manual, carretillas, nivel",
+              "officialHoursPerUnit": 0.2925,
+              "helperHoursPerUnit": 0.3575,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            }
+          ]
+        },
+        {
+          "code": "R03.02",
+          "name": "Contenciones y Delimitadores",
+          "sortOrder": 2,
+          "items": [
+            {
+              "code": "R03.02.001",
+              "name": "Bordes delimitadores de canteros y césped (chapa plegada, acero Corten o durmiente)",
+              "unitOfMeasure": "m",
+              "laborTrade": "PAISAJISMO_JARDINERIA",
+              "crewComposition": "1 Oficial + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.45,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Fijación con estacas ocultas respetando curvas suaves de proyecto.",
+              "requiredEquipmentNotes": "Nivel, mazo, amoladora/dobladora",
+              "officialHoursPerUnit": 0.2025,
+              "helperHoursPerUnit": 0.2475,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R03.02.002",
+              "name": "Murete de contención / cantero elevado en hormigón visto, piedra o mampostería",
+              "unitOfMeasure": "m2",
+              "laborTrade": "ALBANILERIA",
+              "crewComposition": "1 Oficial Albañil + 1 Ayudante",
+              "standardLaborHoursPerUnit": 2.6,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Incluye impermeabilización interior del cantero y barbacanas de drenaje.",
+              "requiredEquipmentNotes": "Hormigonera, encofrados, nivel",
+              "officialHoursPerUnit": 1.17,
+              "helperHoursPerUnit": 1.43,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 3,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R03.02.003",
+              "name": "Deck exterior de madera dura o WPC sobre bastidor elevado",
+              "unitOfMeasure": "m2",
+              "laborTrade": "CARPINTERIA_MADERA",
+              "crewComposition": "1 Oficial Carpintero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.9,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Separación del terreno y geotextil antimaleza bajo estructura.",
+              "requiredEquipmentNotes": "Ingletadora, atornilladora, nivel láser",
+              "officialHoursPerUnit": 0.95,
+              "helperHoursPerUnit": 0.95,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R04",
+      "name": "SISTEMA DE RIEGO AUTOMATIZADO",
+      "sortOrder": 4,
+      "subChapters": [
+        {
+          "code": "R04.01",
+          "name": "Red Hidráulica y Automatización",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R04.01.001",
+              "name": "Zanjeo, tendido de cañería PEBD/PVC y tapado compactado para circuitos de riego",
+              "unitOfMeasure": "m",
+              "laborTrade": "RIEGO_AUTOMATIZADO",
+              "crewComposition": "1 Oficial Regador + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.4,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Profundidad mínima 30 cm; coordinación previa con instalaciones eléctricas y plantación.",
+              "requiredEquipmentNotes": "Zanjadora mecánica / pala zanjera, cortatubos",
+              "officialHoursPerUnit": 0.2,
+              "helperHoursPerUnit": 0.2,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R04.01.002",
+              "name": "Cámara de electroválvulas, colector y filtro principal",
+              "unitOfMeasure": "u",
+              "laborTrade": "RIEGO_AUTOMATIZADO",
+              "crewComposition": "1 Técnico Riego + 1 Ayudante",
+              "standardLaborHoursPerUnit": 2.8,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Verificación de caudal y presión dinámica disponible; accesibilidad para mantenimiento.",
+              "requiredEquipmentNotes": "Llaves, manómetro, pinza crimpeadora estanca",
+              "officialHoursPerUnit": 1.4,
+              "helperHoursPerUnit": 1.4,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": [
+                {
+                  "predecessorItemCode": "R04.01.001",
+                  "dependencyType": "FS",
+                  "lagDays": 0
+                }
+              ]
+            },
+            {
+              "code": "R04.01.003",
+              "name": "Instalación de bomba presurizadora / cisterna dedicada para riego",
+              "unitOfMeasure": "gl",
+              "laborTrade": "RIEGO_AUTOMATIZADO",
+              "crewComposition": "1 Técnico Riego + 1 Electricista",
+              "standardLaborHoursPerUnit": 8.5,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Protección por falta de agua, válvula de retención y tablero de comando.",
+              "requiredEquipmentNotes": "Herramientas hidráulicas, multímetro, manómetro",
+              "officialHoursPerUnit": 8.5,
+              "helperHoursPerUnit": 0.0,
+              "defaultOfficials": 2,
+              "defaultHelpers": 0,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R04.01.004",
+              "name": "Tablero programador automático multizona con sensor de lluvia / Wi-Fi",
+              "unitOfMeasure": "u",
+              "laborTrade": "RIEGO_AUTOMATIZADO",
+              "crewComposition": "1 Técnico Riego",
+              "standardLaborHoursPerUnit": 3.0,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Cableado subterráneo multipar estanco y programación estacional por sector.",
+              "requiredEquipmentNotes": "Multímetro, conectores estancos con gel",
+              "officialHoursPerUnit": 3.0,
+              "helperHoursPerUnit": 0.0,
+              "defaultOfficials": 1,
+              "defaultHelpers": 0,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": [
+                {
+                  "predecessorItemCode": "R04.01.001",
+                  "dependencyType": "FS",
+                  "lagDays": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "R04.02",
+          "name": "Emisores de Riego",
+          "sortOrder": 2,
+          "items": [
+            {
+              "code": "R04.02.001",
+              "name": "Colocación y calibración de aspersores emergentes (pop-up) / rotores",
+              "unitOfMeasure": "u",
+              "laborTrade": "RIEGO_AUTOMATIZADO",
+              "crewComposition": "1 Técnico Riego + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.45,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Solape cabeza-a-cabeza, ajuste de arco y prueba hidráulica a presión nominal.",
+              "requiredEquipmentNotes": "Llave calibradora de boquillas, nivel",
+              "officialHoursPerUnit": 0.225,
+              "helperHoursPerUnit": 0.225,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": [
+                {
+                  "predecessorItemCode": "R04.01.002",
+                  "dependencyType": "FS",
+                  "lagDays": 0
+                }
+              ]
+            },
+            {
+              "code": "R04.02.002",
+              "name": "Tendido de línea de riego por goteo autocompensado en canteros y cercos",
+              "unitOfMeasure": "m",
+              "laborTrade": "RIEGO_AUTOMATIZADO",
+              "crewComposition": "1 Oficial Regador + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.12,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Fijación con estacas cada 1 m y válvula de purga al final de línea.",
+              "requiredEquipmentNotes": "Punzonadora, tijera cortatubos",
+              "officialHoursPerUnit": 0.06,
+              "helperHoursPerUnit": 0.06,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": [
+                {
+                  "predecessorItemCode": "R04.01.002",
+                  "dependencyType": "FS",
+                  "lagDays": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R05",
+      "name": "IMPLANTACIÓN DE CÉSPED",
+      "sortOrder": 5,
+      "subChapters": [
+        {
+          "code": "R05.01",
+          "name": "Césped en Champas y Siembra",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R05.01.001",
+              "name": "Colocación de césped en panes/champas (Grama Bahiana / Bermuda / Tifway)",
+              "unitOfMeasure": "m2",
+              "laborTrade": "PAISAJISMO_JARDINERIA",
+              "crewComposition": "1 Oficial Jardinero + 2 Ayudantes",
+              "standardLaborHoursPerUnit": 0.25,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Implantación en el mismo día de corte de vivero, traba de juntas, top-dressing y riego inmediato.",
+              "requiredEquipmentNotes": "Rolo compactador, cuchillas, rastrillos",
+              "officialHoursPerUnit": 0.083333,
+              "helperHoursPerUnit": 0.166667,
+              "defaultOfficials": 1,
+              "defaultHelpers": 2,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R05.01.002",
+              "name": "Siembra de césped de estación (mezcla deportiva / sombra) con cobertura",
+              "unitOfMeasure": "m2",
+              "laborTrade": "PAISAJISMO_JARDINERIA",
+              "crewComposition": "1 Oficial Jardinero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.14,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Condicionado por temperatura estacional; rastrillado suave y riegos frecuentes cortos.",
+              "requiredEquipmentNotes": "Sembradora, rastrillo, rolo liviano",
+              "officialHoursPerUnit": 0.063,
+              "helperHoursPerUnit": 0.077,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R05.01.003",
+              "name": "Césped sintético paisajístico de alto tránsito sobre base drenante compactada",
+              "unitOfMeasure": "m2",
+              "laborTrade": "PAISAJISMO_JARDINERIA",
+              "crewComposition": "1 Oficial Instalador + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.75,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Pegado de uniones con banda y adhesivo poliuretánico bicomponente + cepillado con arena sílice.",
+              "requiredEquipmentNotes": "Cutter, placa compactadora, cepillo mecánico",
+              "officialHoursPerUnit": 0.3375,
+              "helperHoursPerUnit": 0.4125,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R06",
+      "name": "PLANTACIÓN VEGETAL (ARBOLADO, ARBUSTIVAS Y CANTEROS)",
+      "sortOrder": 6,
+      "subChapters": [
+        {
+          "code": "R06.01",
+          "name": "Árboles y Palmeras",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R06.01.001",
+              "name": "Plantación de árbol 1.ª magnitud / ejemplar adulto (>4 m) con tutorado reforzado",
+              "unitOfMeasure": "u",
+              "laborTrade": "PAISAJISMO_JARDINERIA",
+              "crewComposition": "1 Oficial Paisajista + 2 Ayudantes",
+              "standardLaborHoursPerUnit": 4.5,
+              "laborConditioningFactor": 1.25,
+              "laborConditioningNotes": "Requiere hoyo 2x cepellón, sustrato mejorado, hidrogel e izaje mecánico según peso.",
+              "requiredEquipmentNotes": "Hidrogrúa/minicargadora, palas, tutores y riendas",
+              "officialHoursPerUnit": 1.5,
+              "helperHoursPerUnit": 3.0,
+              "defaultOfficials": 1,
+              "defaultHelpers": 2,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R06.01.002",
+              "name": "Plantación de árbol 2.ª / 3.ª magnitud (2,0–3,5 m) con hoyo, sustrato y tutor",
+              "unitOfMeasure": "u",
+              "laborTrade": "PAISAJISMO_JARDINERIA",
+              "crewComposition": "1 Oficial Jardinero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.8,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Verificación de cuello radicular a nivel, hoyo drenante y riego de asiento.",
+              "requiredEquipmentNotes": "Palas, barreta, tutores de madera, ataduras flexibles",
+              "officialHoursPerUnit": 0.81,
+              "helperHoursPerUnit": 0.99,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R06.01.003",
+              "name": "Plantación de palmera ejemplar (Pindó / Butiá / Washingtonia) con apuntalamiento",
+              "unitOfMeasure": "u",
+              "laborTrade": "PAISAJISMO_JARDINERIA",
+              "crewComposition": "1 Oficial Paisajista + 2 Ayudantes",
+              "standardLaborHoursPerUnit": 5.5,
+              "laborConditioningFactor": 1.25,
+              "laborConditioningNotes": "Izaje con fajas sin dañar estípite, atado temporal de hojas y anclaje contra viento.",
+              "requiredEquipmentNotes": "Grúa/hidrogrúa, fajas textiles, puntales",
+              "officialHoursPerUnit": 1.833333,
+              "helperHoursPerUnit": 3.666667,
+              "defaultOfficials": 1,
+              "defaultHelpers": 2,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            }
+          ]
+        },
+        {
+          "code": "R06.02",
+          "name": "Arbustos, Cercos Vivos, Gramíneas y Cubresuelos",
+          "sortOrder": 2,
+          "items": [
+            {
+              "code": "R06.02.001",
+              "name": "Plantación de cerco vivo / cortina arbustiva (eugenia, olea, fotinia, buxus)",
+              "unitOfMeasure": "m",
+              "laborTrade": "PAISAJISMO_JARDINERIA",
+              "crewComposition": "1 Oficial Jardinero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.65,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Zanja corrida con sustrato enriquecido y densidad uniforme por metro lineal.",
+              "requiredEquipmentNotes": "Palas, hilo de alineación, tijera",
+              "officialHoursPerUnit": 0.2925,
+              "helperHoursPerUnit": 0.3575,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R06.02.002",
+              "name": "Plantación de arbustos ornamentales medianos/grandes (envase 10–25 L)",
+              "unitOfMeasure": "u",
+              "laborTrade": "PAISAJISMO_JARDINERIA",
+              "crewComposition": "1 Oficial Jardinero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.45,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Distribución según asoleamiento y porte adulto del plano de plantación.",
+              "requiredEquipmentNotes": "Palas de punta, fertilizante de arraigo",
+              "officialHoursPerUnit": 0.2025,
+              "helperHoursPerUnit": 0.2475,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R06.02.003",
+              "name": "Plantación de gramíneas ornamentales y herbáceas perennes en macizos",
+              "unitOfMeasure": "m2",
+              "laborTrade": "PAISAJISMO_JARDINERIA",
+              "crewComposition": "1 Oficial Jardinero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.55,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Plantación a tresbolillo (6 a 12 plantas/m² según especie) para cierre rápido.",
+              "requiredEquipmentNotes": "Palitas de mano, rastrillo",
+              "officialHoursPerUnit": 0.2475,
+              "helperHoursPerUnit": 0.3025,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R06.02.004",
+              "name": "Plantación de cubresuelos, tapizantes y trepadoras con tensores/guías",
+              "unitOfMeasure": "m2",
+              "laborTrade": "PAISAJISMO_JARDINERIA",
+              "crewComposition": "1 Oficial Jardinero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.6,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "En trepadoras incluye cable tensor inoxidable o malla de soporte en muro.",
+              "requiredEquipmentNotes": "Taladro, tensores inoxidables, palitas",
+              "officialHoursPerUnit": 0.27,
+              "helperHoursPerUnit": 0.33,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R06.02.005",
+              "name": "Ejecución de jardín vertical / muro verde modular con riego integrado",
+              "unitOfMeasure": "m2",
+              "laborTrade": "PAISAJISMO_JARDINERIA",
+              "crewComposition": "1 Oficial Especializado + 1 Técnico Riego",
+              "standardLaborHoursPerUnit": 4.2,
+              "laborConditioningFactor": 1.2,
+              "laborConditioningNotes": "Exige impermeabilización previa del muro portante, estructura soporte y fertirriego.",
+              "requiredEquipmentNotes": "Nivel láser, atornilladora, herramientas de riego",
+              "officialHoursPerUnit": 4.2,
+              "helperHoursPerUnit": 0.0,
+              "defaultOfficials": 2,
+              "defaultHelpers": 0,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R07",
+      "name": "MULCHING Y ÁRIDOS DECORATIVOS",
+      "sortOrder": 7,
+      "subChapters": [
+        {
+          "code": "R07.01",
+          "name": "Coberturas de Canteros",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R07.01.001",
+              "name": "Colocación de tela antimaleza geotextil permeable en canteros",
+              "unitOfMeasure": "m2",
+              "laborTrade": "PAISAJISMO_JARDINERIA",
+              "crewComposition": "1 Oficial Jardinero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.14,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Cortes en cruz alrededor de especies existentes y fijación con grampas metálicas.",
+              "requiredEquipmentNotes": "Cutter, grampas U, mazo",
+              "officialHoursPerUnit": 0.063,
+              "helperHoursPerUnit": 0.077,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R07.01.002",
+              "name": "Distribución de mulching orgánico (corteza de pino / chip de madera e=7 cm)",
+              "unitOfMeasure": "m2",
+              "laborTrade": "PAISAJISMO_JARDINERIA",
+              "crewComposition": "1 Oficial Jardinero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.16,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Dejar despejado el cuello de troncos para prevenir hongos.",
+              "requiredEquipmentNotes": "Carretilla, horquilla, rastrillo",
+              "officialHoursPerUnit": 0.072,
+              "helperHoursPerUnit": 0.088,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": [
+                {
+                  "predecessorItemCode": "R07.01.001",
+                  "dependencyType": "FS",
+                  "lagDays": 0
+                }
+              ]
+            },
+            {
+              "code": "R07.01.003",
+              "name": "Distribución de áridos decorativos (canto rodado / piedra blanca / granza e=5 cm)",
+              "unitOfMeasure": "m2",
+              "laborTrade": "PAISAJISMO_JARDINERIA",
+              "crewComposition": "1 Oficial Jardinero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.22,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Acarreo pesado en sectores sin acceso vehicular; siempre sobre tela geotextil.",
+              "requiredEquipmentNotes": "Carretilla, palas, rastrillo",
+              "officialHoursPerUnit": 0.099,
+              "helperHoursPerUnit": 0.121,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": [
+                {
+                  "predecessorItemCode": "R07.01.001",
+                  "dependencyType": "FS",
+                  "lagDays": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R08",
+      "name": "ILUMINACIÓN PAISAJÍSTICA EXTERIOR",
+      "sortOrder": 8,
+      "subChapters": [
+        {
+          "code": "R08.01",
+          "name": "Red y Artefactos IP65/IP67",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R08.01.001",
+              "name": "Tendido subterráneo de cableado protegido (sinténax/caño) y cajas estancas IP65",
+              "unitOfMeasure": "m",
+              "laborTrade": "ELECTRICIDAD",
+              "crewComposition": "1 Electricista Matriculado + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.45,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Profundidad reglamentaria con cinta de señalización y protección diferencial 30 mA.",
+              "requiredEquipmentNotes": "Pala zanjera, herramientas aisladas, megóhmetro",
+              "officialHoursPerUnit": 0.2475,
+              "helperHoursPerUnit": 0.2025,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R08.01.002",
+              "name": "Instalación de estacas/proyectores LED IP67 para realce de árboles y follaje",
+              "unitOfMeasure": "u",
+              "laborTrade": "ELECTRICIDAD",
+              "crewComposition": "1 Electricista Matriculado + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.9,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Empalmes sumergibles con resina/gel y direccionamiento nocturno de haz.",
+              "requiredEquipmentNotes": "Multímetro, empalmes estancos IP68",
+              "officialHoursPerUnit": 0.495,
+              "helperHoursPerUnit": 0.405,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R08.01.003",
+              "name": "Instalación de bolardos, balizas de sendero y apliques de muro exterior",
+              "unitOfMeasure": "u",
+              "laborTrade": "ELECTRICIDAD",
+              "crewComposition": "1 Electricista Matriculado + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.15,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Base de anclaje nivelada y sellado estanco de entradas de cable.",
+              "requiredEquipmentNotes": "Rotomartillo, nivel, herramientas aisladas",
+              "officialHoursPerUnit": 0.6325,
+              "helperHoursPerUnit": 0.5175,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R08.01.004",
+              "name": "Tablero exterior con fotocélula, timer astronómico y comando sectorizado",
+              "unitOfMeasure": "u",
+              "laborTrade": "ELECTRICIDAD",
+              "crewComposition": "1 Electricista Matriculado",
+              "standardLaborHoursPerUnit": 4.5,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Sectorización independiente de iluminación peatonal, árboles y pérgolas.",
+              "requiredEquipmentNotes": "Instrumental eléctrico, herramientas aisladas",
+              "officialHoursPerUnit": 4.5,
+              "helperHoursPerUnit": 0.0,
+              "defaultOfficials": 1,
+              "defaultHelpers": 0,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R09",
+      "name": "ESPEJOS DE AGUA, ESTANQUES Y FUENTES",
+      "sortOrder": 9,
+      "subChapters": [
+        {
+          "code": "R09.01",
+          "name": "Elementos Acuáticos Paisajísticos",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R09.01.001",
+              "name": "Construcción de estanque natural / espejo de agua (excavación, geomembrana EPDM y bordes)",
+              "unitOfMeasure": "m2",
+              "laborTrade": "PAISAJISMO_JARDINERIA",
+              "crewComposition": "1 Oficial Especializado + 2 Ayudantes",
+              "standardLaborHoursPerUnit": 3.8,
+              "laborConditioningFactor": 1.15,
+              "laborConditioningNotes": "Cama de arena/geotextil bajo membrana EPDM, sellado de bordes y prueba de estanqueidad.",
+              "requiredEquipmentNotes": "Nivel óptico, herramientas de excavación y sellado",
+              "officialHoursPerUnit": 1.266667,
+              "helperHoursPerUnit": 2.533333,
+              "defaultOfficials": 1,
+              "defaultHelpers": 2,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 2,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R09.01.002",
+              "name": "Sistema de bombeo, recirculación, filtrado biológico/UV y cascada",
+              "unitOfMeasure": "gl",
+              "laborTrade": "SANITARIA",
+              "crewComposition": "1 Técnico Hidráulico + 1 Electricista",
+              "standardLaborHoursPerUnit": 12.0,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Cámara técnica ventilada con protección diferencial exclusiva y acceso para limpieza.",
+              "requiredEquipmentNotes": "Herramientas hidráulicas, multímetro",
+              "officialHoursPerUnit": 12.0,
+              "helperHoursPerUnit": 0.0,
+              "defaultOfficials": 2,
+              "defaultHelpers": 0,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R09.01.003",
+              "name": "Implantación de plantas acuáticas (sumergidas, flotantes y palustres)",
+              "unitOfMeasure": "m2",
+              "laborTrade": "PAISAJISMO_JARDINERIA",
+              "crewComposition": "1 Oficial Paisajista",
+              "standardLaborHoursPerUnit": 0.85,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Canastas sumergidas con sustrato pesado para no enturbiar el agua.",
+              "requiredEquipmentNotes": "Canastas acuáticas, guantes",
+              "officialHoursPerUnit": 0.85,
+              "helperHoursPerUnit": 0.0,
+              "defaultOfficials": 1,
+              "defaultHelpers": 0,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R10",
+      "name": "EQUIPAMIENTO EXTERIOR DE PAISAJISMO",
+      "sortOrder": 10,
+      "subChapters": [
+        {
+          "code": "R10.01",
+          "name": "Estructuras y Mobiliario de Jardín",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R10.01.001",
+              "name": "Pérgola o glorieta de jardín (madera dura o estructura metálica)",
+              "unitOfMeasure": "m2",
+              "laborTrade": "CARPINTERIA_MADERA",
+              "crewComposition": "1 Oficial Carpintero/Herrero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 2.2,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Bases de hormigón empotradas y tratamiento exterior UV/anticorrosivo.",
+              "requiredEquipmentNotes": "Nivel láser, atornilladora, soldadora/ingletadora",
+              "officialHoursPerUnit": 1.1,
+              "helperHoursPerUnit": 1.1,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R10.01.002",
+              "name": "Sector de fogonero / hoguera exterior con solado perimetral y bancos fijos",
+              "unitOfMeasure": "gl",
+              "laborTrade": "ALBANILERIA",
+              "crewComposition": "1 Oficial Albañil + 1 Ayudante",
+              "standardLaborHoursPerUnit": 24.0,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Materiales refractarios en zona de fuego y drenaje central del pozo.",
+              "requiredEquipmentNotes": "Hormigonera, nivel, amoladora",
+              "officialHoursPerUnit": 10.8,
+              "helperHoursPerUnit": 13.2,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R10.01.003",
+              "name": "Bancos, mesas y mobiliario exterior fijo (hormigón, madera dura o hierro)",
+              "unitOfMeasure": "u",
+              "laborTrade": "MOBILIARIO_EQUIPAMIENTO",
+              "crewComposition": "1 Oficial + 1 Ayudante",
+              "standardLaborHoursPerUnit": 2.2,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Anclaje firme a dados de hormigón o solado existente.",
+              "requiredEquipmentNotes": "Rotomartillo, nivel, herramientas manuales",
+              "officialHoursPerUnit": 1.21,
+              "helperHoursPerUnit": 0.99,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R10.01.004",
+              "name": "Maceteros de gran porte (hormigón/chapa/fibrocemento) con drenaje y plantación",
+              "unitOfMeasure": "u",
+              "laborTrade": "PAISAJISMO_JARDINERIA",
+              "crewComposition": "1 Oficial Paisajista + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.4,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Capa de pometina/leca, geotextil separador, sustrato liviano y especie.",
+              "requiredEquipmentNotes": "Carretilla reforzada, fajas, palas",
+              "officialHoursPerUnit": 0.63,
+              "helperHoursPerUnit": 0.77,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R10.01.005",
+              "name": "Ducha exterior de jardín/piscina con desagüe drenante y deck base",
+              "unitOfMeasure": "u",
+              "laborTrade": "SANITARIA",
+              "crewComposition": "1 Sanitarista + 1 Oficial",
+              "standardLaborHoursPerUnit": 6.5,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Conexión de agua fría/caliente y pozo absorbente con canto rodado.",
+              "requiredEquipmentNotes": "Termofusora, nivel, herramientas de albañilería",
+              "officialHoursPerUnit": 6.5,
+              "helperHoursPerUnit": 0.0,
+              "defaultOfficials": 2,
+              "defaultHelpers": 0,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R10.01.006",
+              "name": "Juegos infantiles exteriores / equipamiento deportivo de jardín anclado",
+              "unitOfMeasure": "gl",
+              "laborTrade": "MOBILIARIO_EQUIPAMIENTO",
+              "crewComposition": "1 Oficial Instalador + 1 Ayudante",
+              "standardLaborHoursPerUnit": 14.0,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Bases de hormigón enterradas y verificación de áreas de seguridad y caída.",
+              "requiredEquipmentNotes": "Hoyadora, nivel, llaves de torque",
+              "officialHoursPerUnit": 7.7,
+              "helperHoursPerUnit": 6.3,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R11",
+      "name": "SANIDAD VEGETAL Y MANTENIMIENTO DE ARRAIGO",
+      "sortOrder": 11,
+      "subChapters": [
+        {
+          "code": "R11.01",
+          "name": "Cuidado Inicial y Entrega",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R11.01.001",
+              "name": "Tratamiento fitosanitario preventivo (hormiguicida, fungicida y enraizante)",
+              "unitOfMeasure": "m2",
+              "laborTrade": "PAISAJISMO_JARDINERIA",
+              "crewComposition": "1 Oficial Jardinero Capacitado",
+              "standardLaborHoursPerUnit": 0.06,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Aplicación con baja velocidad de viento y productos habilitados de baja toxicidad.",
+              "requiredEquipmentNotes": "Mochila pulverizadora, EPP completo",
+              "officialHoursPerUnit": 0.06,
+              "helperHoursPerUnit": 0.0,
+              "defaultOfficials": 1,
+              "defaultHelpers": 0,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R11.01.002",
+              "name": "Mantenimiento de arraigo post-obra (primer mes: cortes, reposición, ajuste de riego)",
+              "unitOfMeasure": "gl",
+              "laborTrade": "PAISAJISMO_JARDINERIA",
+              "crewComposition": "1 Oficial Jardinero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 24.0,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Seguimiento semanal de humedad, calibración de aspersores y primer corte de césped.",
+              "requiredEquipmentNotes": "Cortadora de césped, bordeadora, tijeras",
+              "officialHoursPerUnit": 10.8,
+              "helperHoursPerUnit": 13.2,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R11.01.003",
+              "name": "Limpieza final general de solados, bordes y áreas verdes",
+              "unitOfMeasure": "gl",
+              "laborTrade": "LIMPIEZA_VARIOS",
+              "crewComposition": "2 Ayudantes",
+              "standardLaborHoursPerUnit": 10.0,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Lavado de caminerías, retiro de envases de vivero y restos vegetales.",
+              "requiredEquipmentNotes": "Hidrolavadora, sopladora, bolsas",
+              "officialHoursPerUnit": 0.0,
+              "helperHoursPerUnit": 10.0,
+              "defaultOfficials": 0,
+              "defaultHelpers": 2,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Guías Técnicas de Parquización y Riego INTA / CYPE Espacios Urbanos Argentina",
+              "defaultItemPredecessors": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "schedulingDefaults": {
+    "workdayHours": 8.0,
+    "includeSaturdays": false,
+    "roundingPolicy": "CEILING_WHOLE_WORKING_DAY",
+    "allowHalfDays": false,
+    "laborFormula": "BOTTLENECK_MAX_OFFICIAL_HELPER"
+  },
+  "chapterDependencies": [
+    {
+      "chapterCode": "R02",
+      "predecessorChapterCode": "R01",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Desmalezado, destronque y replanteo previos a movimiento de suelos y drenajes."
+    },
+    {
+      "chapterCode": "R03",
+      "predecessorChapterCode": "R02",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Nivelación de pendientes y drenajes listos antes de senderos, bordes y muros."
+    },
+    {
+      "chapterCode": "R09",
+      "predecessorChapterCode": "R02",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Movimiento de suelos base para excavación de espejos de agua."
+    },
+    {
+      "chapterCode": "R09",
+      "predecessorChapterCode": "R03",
+      "dependencyType": "SS",
+      "lagDays": 1,
+      "reason": "Coordinación de bordes de estanque con obra civil exterior."
+    },
+    {
+      "chapterCode": "R04",
+      "predecessorChapterCode": "R02",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Nivelación de terreno previa a zanjeo de riego."
+    },
+    {
+      "chapterCode": "R04",
+      "predecessorChapterCode": "R03",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Senderos y pases definidos para tendido y prueba del riego automatizado."
+    },
+    {
+      "chapterCode": "R08",
+      "predecessorChapterCode": "R03",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Caminerías y muretes construidos para fijar bolardos y apliques."
+    },
+    {
+      "chapterCode": "R08",
+      "predecessorChapterCode": "R04",
+      "dependencyType": "SS",
+      "lagDays": 1,
+      "reason": "Zanjeo subterráneo eléctrico coordinado con cañerías de riego."
+    },
+    {
+      "chapterCode": "R10",
+      "predecessorChapterCode": "R03",
+      "dependencyType": "FS",
+      "lagDays": 3,
+      "reason": "Curado de bases/solados antes de montar pérgolas, fogonero y bancos."
+    },
+    {
+      "chapterCode": "R10",
+      "predecessorChapterCode": "R08",
+      "dependencyType": "SS",
+      "lagDays": 1,
+      "reason": "Acometidas eléctricas coordinadas en pérgolas y sectores de estar."
+    },
+    {
+      "chapterCode": "R06",
+      "predecessorChapterCode": "R04",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Sistema de riego probado para garantizar riego de asiento al plantar."
+    },
+    {
+      "chapterCode": "R06",
+      "predecessorChapterCode": "R09",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Estanques construidos antes de plantación perimetral y acuática."
+    },
+    {
+      "chapterCode": "R06",
+      "predecessorChapterCode": "R10",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Equipamiento pesado montado para evitar daños a árboles y arbustos."
+    },
+    {
+      "chapterCode": "R05",
+      "predecessorChapterCode": "R04",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Aspersores instalados y calibrados antes de colocar champas de césped."
+    },
+    {
+      "chapterCode": "R05",
+      "predecessorChapterCode": "R06",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Tránsito pesado de plantación concluido antes de implantar césped."
+    },
+    {
+      "chapterCode": "R07",
+      "predecessorChapterCode": "R06",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Plantación en canteros terminada antes de tela geotextil y mulching."
+    },
+    {
+      "chapterCode": "R07",
+      "predecessorChapterCode": "R05",
+      "dependencyType": "SS",
+      "lagDays": 1,
+      "reason": "Terminación simultánea de bordes de césped y cobertura de canteros."
+    },
+    {
+      "chapterCode": "R11",
+      "predecessorChapterCode": "R05",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Césped implantado para iniciar mantenimiento de arraigo."
+    },
+    {
+      "chapterCode": "R11",
+      "predecessorChapterCode": "R07",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Mulching y áridos terminados previo a limpieza final y sanidad."
+    },
+    {
+      "chapterCode": "R11",
+      "predecessorChapterCode": "R08",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Iluminación instalada y probada antes de entrega."
+    }
+  ]
+}

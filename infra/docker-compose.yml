@@ -1,0 +1,73 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: archiplan-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-archbudget}
+      POSTGRES_USER: ${POSTGRES_USER:-archbudget}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-archbudget_dev}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - archiplan_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-archbudget} -d ${POSTGRES_DB:-archbudget}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build:
+      context: ..
+      dockerfile: infra/backend.Dockerfile
+    container_name: archiplan-backend
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      ASPNETCORE_ENVIRONMENT: ${ASPNETCORE_ENVIRONMENT:-Production}
+      ASPNETCORE_URLS: http://+:8080
+      ConnectionStrings__DefaultConnection: Host=postgres;Port=5432;Database=${POSTGRES_DB:-archbudget};Username=${POSTGRES_USER:-archbudget};Password=${POSTGRES_PASSWORD:-archbudget_dev}
+      Jwt__Issuer: ${JWT_ISSUER:-ArchiPlan.Api}
+      Jwt__Audience: ${JWT_AUDIENCE:-ArchiPlan.Web}
+      Jwt__SigningKey: ${JWT_SIGNING_KEY:-ARCHIPLAN_PROD_REPLACE_SIGNING_KEY_32_BYTES_MIN_2026!}
+      Jwt__AccessTokenMinutes: ${JWT_ACCESS_TOKEN_MINUTES:-15}
+      Jwt__RefreshTokenDays: ${JWT_REFRESH_TOKEN_DAYS:-7}
+      Cors__AllowedOriginsCsv: ${CORS_ALLOWED_ORIGINS:-http://localhost:3000}
+      RateLimiting__LoginPermitLimit: ${RATE_LIMIT_LOGIN_PERMITS:-10}
+      RateLimiting__LoginWindowSeconds: ${RATE_LIMIT_LOGIN_WINDOW_SECONDS:-60}
+      RateLimiting__SessionPermitLimit: ${RATE_LIMIT_SESSION_PERMITS:-30}
+      RateLimiting__SessionWindowSeconds: ${RATE_LIMIT_SESSION_WINDOW_SECONDS:-60}
+      ForwardedHeaders__KnownNetworks__0: ${FORWARDED_HEADERS_NETWORK:-172.16.0.0/12}
+      Seed__Enabled: ${SEED_ENABLED:-true}
+      Seed__AdminEmail: ${SEED_ADMIN_EMAIL:-admin@archiplan.local}
+      Seed__AdminPassword: ${SEED_ADMIN_PASSWORD:-Admin1234!}
+      Seed__AdminFullName: ${SEED_ADMIN_FULL_NAME:-Administrador Plataforma}
+      Seed__DefaultTenantCode: ${SEED_DEFAULT_TENANT_CODE:-EST-001}
+      Seed__DefaultTenantName: ${SEED_DEFAULT_TENANT_NAME:-Estudio Base de Arquitectura}
+      Seed__DefaultTenantTaxId: ${SEED_DEFAULT_TENANT_TAX_ID:-30-00000000-0}
+      Seed__ProfessionalEmail: ${SEED_PROFESSIONAL_EMAIL:-arquitecto@archiplan.local}
+      Seed__ProfessionalPassword: ${SEED_PROFESSIONAL_PASSWORD:-Arqui1234!}
+      Seed__ProfessionalFullName: ${SEED_PROFESSIONAL_FULL_NAME:-Arquitecto Titular}
+      Storage__StudioLogosPath: /app/storage/studio-logos
+    volumes:
+      - archiplan_logos:/app/storage/studio-logos
+    ports:
+      - "${BACKEND_PORT:-8080}:8080"
+
+  frontend:
+    build:
+      context: ..
+      dockerfile: infra/frontend.Dockerfile
+    container_name: archiplan-frontend
+    restart: unless-stopped
+    depends_on:
+      - backend
+    ports:
+      - "${FRONTEND_PORT:-3000}:80"
+
+volumes:
+  archiplan_pgdata:
+  archiplan_logos:

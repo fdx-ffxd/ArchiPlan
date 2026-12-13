@@ -1,0 +1,1458 @@
+{
+  "schemaVersion": "3.0-catalog-scheduling",
+  "includesPrices": false,
+  "template": {
+    "code": "INTERIORISMO",
+    "name": "Interiorismo y Equipamiento",
+    "description": "Catálogo estructural y de tiempos normalizados (12 rubros, 14 subrubros, 56 ítems) con rendimientos Oficial/Ayudante (jornada 8 h), cuadrilla recomendada, tiempos técnicos de espera y 24 reglas de precedencia constructiva (INTERIORISMO), sin precios base."
+  },
+  "chapters": [
+    {
+      "code": "R01",
+      "name": "PROTECCIONES, RETIROS Y ADECUACIÓN INICIAL",
+      "sortOrder": 1,
+      "subChapters": [
+        {
+          "code": "R01.01",
+          "name": "Protecciones en Edificios y Demoliciones Menores",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R01.01.001",
+              "name": "Protección integral de pisos existentes, ascensores, aberturas y áreas comunes",
+              "unitOfMeasure": "m2",
+              "laborTrade": "LIMPIEZA_VARIOS",
+              "crewComposition": "2 Ayudantes",
+              "standardLaborHoursPerUnit": 0.25,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Obligatorio en edificios en consorcio; cartón corrugado, film y cintas sin residuo.",
+              "requiredEquipmentNotes": "Cutter, cintas de enmascarar, cobertores",
+              "officialHoursPerUnit": 0.0,
+              "helperHoursPerUnit": 0.25,
+              "defaultOfficials": 0,
+              "defaultHelpers": 2,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R01.01.002",
+              "name": "Retiro cuidadoso de mobiliario existente, cortinas, artefactos y aberturas",
+              "unitOfMeasure": "gl",
+              "laborTrade": "OBRA_SECA",
+              "crewComposition": "1 Oficial + 1 Ayudante",
+              "standardLaborHoursPerUnit": 10.0,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Condicionado por horarios de consorcio y uso de ascensor de servicio.",
+              "requiredEquipmentNotes": "Atornilladora, herramientas manuales, embalaje",
+              "officialHoursPerUnit": 5.0,
+              "helperHoursPerUnit": 5.0,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R01.01.003",
+              "name": "Demolición selectiva de tabiques interiores y picado de revestimientos existentes",
+              "unitOfMeasure": "m2",
+              "laborTrade": "ALBANILERIA",
+              "crewComposition": "1 Oficial + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.15,
+              "laborConditioningFactor": 1.2,
+              "laborConditioningNotes": "Acarreo en bolsas cerradas por ascensor/escalera; control estricto de polvo y ruidos.",
+              "requiredEquipmentNotes": "Rotomartillo, aspiradora, bolsas escombro, volquete",
+              "officialHoursPerUnit": 0.5175,
+              "helperHoursPerUnit": 0.6325,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R01.01.004",
+              "name": "Retiro de pisos existentes y preparación/reparación de carpeta base",
+              "unitOfMeasure": "m2",
+              "laborTrade": "ALBANILERIA",
+              "crewComposition": "1 Oficial + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.95,
+              "laborConditioningFactor": 1.15,
+              "laborConditioningNotes": "Verificación de niveles resultantes respecto a umbrales y puertas existentes.",
+              "requiredEquipmentNotes": "Rotomartillo, amoladora con copa diamante, aspiradora",
+              "officialHoursPerUnit": 0.4275,
+              "helperHoursPerUnit": 0.5225,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R02",
+      "name": "OBRA SECA, TABIQUERÍA Y CIELORRASOS DE DISEÑO",
+      "sortOrder": 2,
+      "subChapters": [
+        {
+          "code": "R02.01",
+          "name": "Tabiques y Revestimientos de Yeso",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R02.01.001",
+              "name": "Tabique interior en placa de yeso con aislación acústica (lana mineral 50 mm)",
+              "unitOfMeasure": "m2",
+              "laborTrade": "OBRA_SECA",
+              "crewComposition": "1 Oficial Durlockero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.15,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Incluye banda acústica perimetral, refuerzos para muebles/TV y masillado Q3.",
+              "requiredEquipmentNotes": "Atornilladora, nivel láser, lijadora con aspiración",
+              "officialHoursPerUnit": 0.575,
+              "helperHoursPerUnit": 0.575,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 2,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R02.01.002",
+              "name": "Revestimiento de muros existentes en seco (medio tabique / emplacado nivelador)",
+              "unitOfMeasure": "m2",
+              "laborTrade": "OBRA_SECA",
+              "crewComposition": "1 Oficial Durlockero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.95,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Corrección de desplomes sin obra húmeda; pases ocultos para TV y electricidad.",
+              "requiredEquipmentNotes": "Nivel láser, atornilladora, tijera chapa",
+              "officialHoursPerUnit": 0.475,
+              "helperHoursPerUnit": 0.475,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 2,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R02.01.003",
+              "name": "Mueble de obra seca / nichos empotrados / biblioteca en placa de yeso",
+              "unitOfMeasure": "m2",
+              "laborTrade": "OBRA_SECA",
+              "crewComposition": "1 Oficial Durlockero Especializado + 1 Ayudante",
+              "standardLaborHoursPerUnit": 2.4,
+              "laborConditioningFactor": 1.15,
+              "laborConditioningNotes": "Alta densidad de aristas con cantoneras metálicas y precisión milimétrica.",
+              "requiredEquipmentNotes": "Nivel láser, atornilladora, espátulas de precisión",
+              "officialHoursPerUnit": 1.2,
+              "helperHoursPerUnit": 1.2,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 2,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            }
+          ]
+        },
+        {
+          "code": "R02.02",
+          "name": "Cielorrasos Arquitectónicos",
+          "sortOrder": 2,
+          "items": [
+            {
+              "code": "R02.02.001",
+              "name": "Cielorraso suspendido junta tomada con buña perimetral Z y terminación Q4",
+              "unitOfMeasure": "m2",
+              "laborTrade": "OBRA_SECA",
+              "crewComposition": "1 Oficial Durlockero Especializado + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.45,
+              "laborConditioningFactor": 1.15,
+              "laborConditioningNotes": "Terminación lisa para iluminación rasante; coordinación con planos de iluminación y A.A.",
+              "requiredEquipmentNotes": "Andamio liviano, nivel láser, lijadora con aspiración",
+              "officialHoursPerUnit": 0.725,
+              "helperHoursPerUnit": 0.725,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 2,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R02.02.002",
+              "name": "Cajones, desniveles, taparrollos y gargantas ocultas para tiras LED",
+              "unitOfMeasure": "m",
+              "laborTrade": "OBRA_SECA",
+              "crewComposition": "1 Oficial Durlockero Especializado + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.3,
+              "laborConditioningFactor": 1.15,
+              "laborConditioningNotes": "Trabajo de alta precisión en aristas rectas y registro para fuentes de alimentación.",
+              "requiredEquipmentNotes": "Nivel láser, atornilladora, ingletadora perfiles",
+              "officialHoursPerUnit": 0.65,
+              "helperHoursPerUnit": 0.65,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 2,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R02.02.003",
+              "name": "Cielorraso acústico desmontable o con paneles listonados fonoabsorbentes",
+              "unitOfMeasure": "m2",
+              "laborTrade": "CARPINTERIA_MADERA",
+              "crewComposition": "1 Oficial Instalador + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.55,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Alineación modular exacta con luminarias lineales y difusores.",
+              "requiredEquipmentNotes": "Nivel láser, sierra inmersión, atornilladora",
+              "officialHoursPerUnit": 0.775,
+              "helperHoursPerUnit": 0.775,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 2,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R03",
+      "name": "REVESTIMIENTOS DECORATIVOS DE PARAMENTOS",
+      "sortOrder": 3,
+      "subChapters": [
+        {
+          "code": "R03.01",
+          "name": "Acabados Especiales de Muros",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R03.01.001",
+              "name": "Revestimiento listonado / varillado en madera natural o WPC sobre bastidor",
+              "unitOfMeasure": "m2",
+              "laborTrade": "CARPINTERIA_MADERA",
+              "crewComposition": "1 Oficial Carpintero Especializado + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.85,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Encuentros prolijos con cajas eléctricas, zócalos y cielorraso.",
+              "requiredEquipmentNotes": "Ingletadora precisión, nivel láser, clavadora/adhesivo",
+              "officialHoursPerUnit": 0.925,
+              "helperHoursPerUnit": 0.925,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R03.01.002",
+              "name": "Revestimiento decorativo en microcemento alisado en paredes y baños",
+              "unitOfMeasure": "m2",
+              "laborTrade": "PISOS_REVESTIMIENTOS",
+              "crewComposition": "1 Oficial Aplicador Especializado + 1 Ayudante",
+              "standardLaborHoursPerUnit": 2.1,
+              "laborConditioningFactor": 1.15,
+              "laborConditioningNotes": "Preparación de soporte con malla fibra, 2 manos base, 2 finas y sellador poliuretánico.",
+              "requiredEquipmentNotes": "Llanas acero flexible, lijadora orbital con aspiración",
+              "officialHoursPerUnit": 1.05,
+              "helperHoursPerUnit": 1.05,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 2,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R03.01.003",
+              "name": "Colocación de porcelanato gran formato / placa sinterizada en baños y cocinas",
+              "unitOfMeasure": "m2",
+              "laborTrade": "PISOS_REVESTIMIENTOS",
+              "crewComposition": "1 Oficial Colocador Especializado + 1 Ayudante",
+              "standardLaborHoursPerUnit": 2.4,
+              "laborConditioningFactor": 1.2,
+              "laborConditioningNotes": "Doble encolado C2TE S1, sistema nivelador de cuñas y cortes a 45° (bisel).",
+              "requiredEquipmentNotes": "Ventosas gran formato, cortadora riel, amoladora velocidad variable",
+              "officialHoursPerUnit": 1.2,
+              "helperHoursPerUnit": 1.2,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 2,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R03.01.004",
+              "name": "Colocación de empapelado vinílico / mural fotográfico / revestimiento textil",
+              "unitOfMeasure": "m2",
+              "laborTrade": "PINTURA",
+              "crewComposition": "1 Oficial Empapelador + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.75,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Requiere muro perfectamente liso, sellado y seco; casado exacto de trama.",
+              "requiredEquipmentNotes": "Mesa de corte, escobillas, nivel láser, cutter de precisión",
+              "officialHoursPerUnit": 0.375,
+              "helperHoursPerUnit": 0.375,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R03.01.005",
+              "name": "Molduras decorativas de poliuretano/EPS (boiserie, cornisas y marcos de pared)",
+              "unitOfMeasure": "m",
+              "laborTrade": "CARPINTERIA_MADERA",
+              "crewComposition": "1 Oficial Especializado",
+              "standardLaborHoursPerUnit": 0.45,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Cortes a inglete milimétricos, masillado de uniones y pintado integrado.",
+              "requiredEquipmentNotes": "Ingletadora de precisión, nivel láser, pistola adhesivo",
+              "officialHoursPerUnit": 0.45,
+              "helperHoursPerUnit": 0.0,
+              "defaultOfficials": 1,
+              "defaultHelpers": 0,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R04",
+      "name": "PISOS INTERIORES Y ZÓCALOS",
+      "sortOrder": 4,
+      "subChapters": [
+        {
+          "code": "R04.01",
+          "name": "Solados de Interiorismo",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R04.01.001",
+              "name": "Masa autonivelante fina previa a colocación de pisos vinílicos/madera",
+              "unitOfMeasure": "m2",
+              "laborTrade": "PISOS_REVESTIMIENTOS",
+              "crewComposition": "1 Oficial + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.55,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Planicidad exigida <2 mm en regla de 2 m; respetar tiempo de secado.",
+              "requiredEquipmentNotes": "Mezcladora, rodillo desaireador, nivel láser",
+              "officialHoursPerUnit": 0.275,
+              "helperHoursPerUnit": 0.275,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 2,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R04.01.002",
+              "name": "Colocación de piso vinílico rígido SPC / LVT sistema click o pegado",
+              "unitOfMeasure": "m2",
+              "laborTrade": "PISOS_REVESTIMIENTOS",
+              "crewComposition": "1 Oficial Colocador + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.65,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Incluye manta acústica y perfiles de transición metálicos entre ambientes.",
+              "requiredEquipmentNotes": "Guillotina/ingletadora, separadores, mazo",
+              "officialHoursPerUnit": 0.325,
+              "helperHoursPerUnit": 0.325,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": [
+                {
+                  "predecessorItemCode": "R04.01.001",
+                  "dependencyType": "FS",
+                  "lagDays": 2
+                }
+              ]
+            },
+            {
+              "code": "R04.01.003",
+              "name": "Colocación de piso de madera ingeniería prefinished (flotante o pegado)",
+              "unitOfMeasure": "m2",
+              "laborTrade": "CARPINTERIA_MADERA",
+              "crewComposition": "1 Oficial Pisero Carpintero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.15,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Control de humedad de carpeta (<2,5 %); aclimatación 48 hs en obra.",
+              "requiredEquipmentNotes": "Ingletadora, sierra caladora, higrómetro",
+              "officialHoursPerUnit": 0.575,
+              "helperHoursPerUnit": 0.575,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": [
+                {
+                  "predecessorItemCode": "R04.01.001",
+                  "dependencyType": "FS",
+                  "lagDays": 2
+                }
+              ]
+            },
+            {
+              "code": "R04.01.004",
+              "name": "Pulido, plastificado o hidrolaqueado de pisos de madera existentes",
+              "unitOfMeasure": "m2",
+              "laborTrade": "CARPINTERIA_MADERA",
+              "crewComposition": "1 Oficial Pulidor + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.95,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Trabajo con ambiente completamente vacío y aspiración de polvo; 3 manos de laca.",
+              "requiredEquipmentNotes": "Pulidora de banda, orilladora, aspiradora industrial",
+              "officialHoursPerUnit": 0.475,
+              "helperHoursPerUnit": 0.475,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 2,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R04.01.005",
+              "name": "Colocación de porcelanato interior rectificado (60x60 / 60x120 / 120x120)",
+              "unitOfMeasure": "m2",
+              "laborTrade": "PISOS_REVESTIMIENTOS",
+              "crewComposition": "1 Oficial Colocador + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.65,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Replanteo de piezas enteras en accesos, clips niveladores y junta mínima 1,5 mm.",
+              "requiredEquipmentNotes": "Cortadora profesional, ventosas, nivel láser",
+              "officialHoursPerUnit": 0.825,
+              "helperHoursPerUnit": 0.825,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 2,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": [
+                {
+                  "predecessorItemCode": "R04.01.001",
+                  "dependencyType": "FS",
+                  "lagDays": 2
+                }
+              ]
+            },
+            {
+              "code": "R04.01.006",
+              "name": "Zócalos altos de EPS/MDF prepintados o madera (h=10–15 cm)",
+              "unitOfMeasure": "m",
+              "laborTrade": "CARPINTERIA_MADERA",
+              "crewComposition": "1 Oficial Instalador + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.38,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Ingletes cerrados, sellado superior acrílico pintable y calado en contramarcos.",
+              "requiredEquipmentNotes": "Ingletadora, pistola de sellador, clavadora",
+              "officialHoursPerUnit": 0.19,
+              "helperHoursPerUnit": 0.19,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": [
+                {
+                  "predecessorItemCode": "R04.01.002",
+                  "dependencyType": "FS",
+                  "lagDays": 1
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R05",
+      "name": "ADECUACIÓN DE INSTALACIONES Y DOMÓTICA",
+      "sortOrder": 5,
+      "subChapters": [
+        {
+          "code": "R05.01",
+          "name": "Electricidad, Domótica y Climatización",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R05.01.001",
+              "name": "Reacondicionamiento de tablero eléctrico, circuitos exclusivos y protecciones",
+              "unitOfMeasure": "gl",
+              "laborTrade": "ELECTRICIDAD",
+              "crewComposition": "1 Electricista Matriculado + 1 Ayudante",
+              "standardLaborHoursPerUnit": 10.0,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Separación de circuitos de iluminación LED, hornos/inducción, A.A. y domótica.",
+              "requiredEquipmentNotes": "Instrumental eléctrico, herramientas aisladas",
+              "officialHoursPerUnit": 5.5,
+              "helperHoursPerUnit": 4.5,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R05.01.002",
+              "name": "Recableado y reubicación de bocas eléctricas, tomas USB y datos",
+              "unitOfMeasure": "u",
+              "laborTrade": "ELECTRICIDAD",
+              "crewComposition": "1 Electricista Matriculado + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.9,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Incluye calado/canalización limpia y cambio integral de bastidores y teclas de diseño.",
+              "requiredEquipmentNotes": "Acanaladora con aspiración, pasacables, nivel",
+              "officialHoursPerUnit": 1.045,
+              "helperHoursPerUnit": 0.855,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R05.01.003",
+              "name": "Instalación de módulos de domótica, dimmers y escenas de iluminación",
+              "unitOfMeasure": "u",
+              "laborTrade": "ELECTRICIDAD",
+              "crewComposition": "1 Técnico Electricista Especializado",
+              "standardLaborHoursPerUnit": 1.4,
+              "laborConditioningFactor": 1.15,
+              "laborConditioningNotes": "Verificación de neutro en cajas, compatibilidad de drivers dimmeables y configuración.",
+              "requiredEquipmentNotes": "Multímetro, herramientas aisladas, laptop/app",
+              "officialHoursPerUnit": 1.4,
+              "helperHoursPerUnit": 0.0,
+              "defaultOfficials": 1,
+              "defaultHelpers": 0,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R05.01.004",
+              "name": "Preinstalación e instalación de equipos de aire acondicionado (split / ductos)",
+              "unitOfMeasure": "u",
+              "laborTrade": "CLIMATIZACION",
+              "crewComposition": "1 Técnico Climatización + 1 Ayudante",
+              "standardLaborHoursPerUnit": 4.5,
+              "laborConditioningFactor": 1.15,
+              "laborConditioningNotes": "Evaluar acceso para unidad exterior en balcón/fachada y reglamento de consorcio.",
+              "requiredEquipmentNotes": "Bomba de vacío, manómetros, dobladora, nivel",
+              "officialHoursPerUnit": 2.475,
+              "helperHoursPerUnit": 2.025,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R05.01.005",
+              "name": "Adecuación puntual de cañerías sanitarias y recambio de artefactos/griferías",
+              "unitOfMeasure": "gl",
+              "laborTrade": "SANITARIA",
+              "crewComposition": "1 Sanitarista Matriculado + 1 Ayudante",
+              "standardLaborHoursPerUnit": 18.0,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Incluye desagües de isla/bacha, instalación de griferías embutidas y prueba estanca.",
+              "requiredEquipmentNotes": "Termofusora, bomba prueba hidráulica, nivel",
+              "officialHoursPerUnit": 9.0,
+              "helperHoursPerUnit": 9.0,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R06",
+      "name": "ILUMINACIÓN ARQUITECTÓNICA",
+      "sortOrder": 6,
+      "subChapters": [
+        {
+          "code": "R06.01",
+          "name": "Artefactos, Rieles y Perfiles LED",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R06.01.001",
+              "name": "Instalación de perfiles de aluminio embutidos/aplicados con tira LED y difusor",
+              "unitOfMeasure": "m",
+              "laborTrade": "ELECTRICIDAD",
+              "crewComposition": "1 Electricista Especializado + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.1,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Soldadura de contactos, ubicación accesible de fuentes 12/24V y continuidad lumínica.",
+              "requiredEquipmentNotes": "Soldador estaño, ingletadora aluminio, multímetro",
+              "officialHoursPerUnit": 0.605,
+              "helperHoursPerUnit": 0.495,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R06.01.002",
+              "name": "Instalación de sistema de riel magnético embutido o suspendido con módulos LED",
+              "unitOfMeasure": "m",
+              "laborTrade": "ELECTRICIDAD",
+              "crewComposition": "1 Electricista Especializado + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.35,
+              "laborConditioningFactor": 1.15,
+              "laborConditioningNotes": "Coordinación exacta durante armado de cielorraso si es embutido trimless.",
+              "requiredEquipmentNotes": "Nivel láser, taladro, multímetro",
+              "officialHoursPerUnit": 0.7425,
+              "helperHoursPerUnit": 0.6075,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R06.01.003",
+              "name": "Colocación de spots embutidos, apliques decorativos y artefactos técnicos",
+              "unitOfMeasure": "u",
+              "laborTrade": "ELECTRICIDAD",
+              "crewComposition": "1 Electricista + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.55,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Calado limpio con mecha copa respetando ejes y simetría de cielorraso.",
+              "requiredEquipmentNotes": "Mecha copa con colector polvo, escalera",
+              "officialHoursPerUnit": 0.3025,
+              "helperHoursPerUnit": 0.2475,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R06.01.004",
+              "name": "Instalación de luminarias colgantes decorativas de gran porte / arañas",
+              "unitOfMeasure": "u",
+              "laborTrade": "ELECTRICIDAD",
+              "crewComposition": "1 Electricista + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.6,
+              "laborConditioningFactor": 1.15,
+              "laborConditioningNotes": "Verificación de anclaje resistente a losa/estructura superior y nivelación de tensores.",
+              "requiredEquipmentNotes": "Andamio liviano, rotomartillo, nivel láser",
+              "officialHoursPerUnit": 0.88,
+              "helperHoursPerUnit": 0.72,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R07",
+      "name": "CARPINTERÍA INTERIOR, HERRERÍA FINA Y VIDRIERÍA",
+      "sortOrder": 7,
+      "subChapters": [
+        {
+          "code": "R07.01",
+          "name": "Puertas, Mamparas y Divisores",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R07.01.001",
+              "name": "Puertas interiores piso-techo o con marco oculto enrasado (filomuro)",
+              "unitOfMeasure": "u",
+              "laborTrade": "CARPINTERIA_ABERTURAS",
+              "crewComposition": "1 Oficial Carpintero Especializado + 1 Ayudante",
+              "standardLaborHoursPerUnit": 4.2,
+              "laborConditioningFactor": 1.2,
+              "laborConditioningNotes": "Exige emplome milimétrico previo a masillado final y bisagras ocultas 3D.",
+              "requiredEquipmentNotes": "Nivel láser, atornilladora, cuñas de precisión",
+              "officialHoursPerUnit": 2.31,
+              "helperHoursPerUnit": 1.89,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R07.01.002",
+              "name": "Puertas corredizas embutidas o con riel visto de diseño",
+              "unitOfMeasure": "u",
+              "laborTrade": "CARPINTERIA_ABERTURAS",
+              "crewComposition": "1 Oficial Carpintero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 3.2,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Verificación de rigidez de dintel superior y regulación de frenos soft-close.",
+              "requiredEquipmentNotes": "Nivel láser, atornilladora",
+              "officialHoursPerUnit": 1.76,
+              "helperHoursPerUnit": 1.44,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R07.01.003",
+              "name": "Divisor interior en herrería fina (hierro pintado a horno + vidrio repartido/acanalado)",
+              "unitOfMeasure": "m2",
+              "laborTrade": "ESTRUCTURA_METALICA",
+              "crewComposition": "1 Oficial Herrero + 1 Oficial Vidriero",
+              "standardLaborHoursPerUnit": 2.8,
+              "laborConditioningFactor": 1.15,
+              "laborConditioningNotes": "Replanteo láser tras terminación de pisos y cielorrasos; ingreso por ascensor/escalera.",
+              "requiredEquipmentNotes": "Nivel láser, ventosas, atornilladora, sellador neutro",
+              "officialHoursPerUnit": 2.8,
+              "helperHoursPerUnit": 0.0,
+              "defaultOfficials": 2,
+              "defaultHelpers": 0,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R07.01.004",
+              "name": "Mampara de baño en vidrio templado 8/10 mm (fija o batiente/corrediza)",
+              "unitOfMeasure": "m2",
+              "laborTrade": "VIDRIERIA",
+              "crewComposition": "1 Oficial Vidriero Especializado + 1 Ayudante",
+              "standardLaborHoursPerUnit": 2.2,
+              "laborConditioningFactor": 1.15,
+              "laborConditioningNotes": "Medición definitiva solo después de colocado el porcelanato; herrajes inoxidables y burletes.",
+              "requiredEquipmentNotes": "Ventosas, nivel láser, taladro con mecha vidrio/porcelanato",
+              "officialHoursPerUnit": 1.21,
+              "helperHoursPerUnit": 0.99,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R07.01.005",
+              "name": "Espejos a medida con pulido perimetral y retroiluminación LED / desempañador",
+              "unitOfMeasure": "m2",
+              "laborTrade": "VIDRIERIA",
+              "crewComposition": "1 Oficial Vidriero + 1 Electricista",
+              "standardLaborHoursPerUnit": 1.8,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Previsión de toma oculta, fijación con silicona neutra específica para espejos.",
+              "requiredEquipmentNotes": "Ventosas, nivel láser, pistola sellador neutro",
+              "officialHoursPerUnit": 1.8,
+              "helperHoursPerUnit": 0.0,
+              "defaultOfficials": 2,
+              "defaultHelpers": 0,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R08",
+      "name": "MESADAS, MÁRMOLES Y PIEDRAS",
+      "sortOrder": 8,
+      "subChapters": [
+        {
+          "code": "R08.01",
+          "name": "Mesadas de Cocina, Islas y Baños",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R08.01.001",
+              "name": "Mesada de cocina y alzada en cuarzo / piedra sinterizada (Dekton/Neolith/Silestone)",
+              "unitOfMeasure": "m2",
+              "laborTrade": "MARMOLERIA",
+              "crewComposition": "1 Oficial Marmolero + 2 Ayudantes",
+              "standardLaborHoursPerUnit": 3.6,
+              "laborConditioningFactor": 1.2,
+              "laborConditioningNotes": "Plantillado láser tras instalar muebles; calados de anafe/bacha en taller e izaje delicado.",
+              "requiredEquipmentNotes": "Ventosas pesadas, nivel láser, adhesivo epoxi color",
+              "officialHoursPerUnit": 1.2,
+              "helperHoursPerUnit": 2.4,
+              "defaultOfficials": 1,
+              "defaultHelpers": 2,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R08.01.002",
+              "name": "Isla revestida en piedra sinterizada/mármol con faldones a inglete 45° (cascada)",
+              "unitOfMeasure": "m2",
+              "laborTrade": "MARMOLERIA",
+              "crewComposition": "1 Oficial Marmolero Especializado + 2 Ayudantes",
+              "standardLaborHoursPerUnit": 4.5,
+              "laborConditioningFactor": 1.25,
+              "laborConditioningNotes": "Veteado continuo (bookmatch) y refuerzo interno; cuidado extremo en accesos de edificio.",
+              "requiredEquipmentNotes": "Ventosas, sargentos de inglete, nivel láser",
+              "officialHoursPerUnit": 1.5,
+              "helperHoursPerUnit": 3.0,
+              "defaultOfficials": 1,
+              "defaultHelpers": 2,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R08.01.003",
+              "name": "Mesada de baño / vanitory en mármol, granito o piedra sinterizada con bacha",
+              "unitOfMeasure": "m2",
+              "laborTrade": "MARMOLERIA",
+              "crewComposition": "1 Oficial Marmolero + 1 Ayudante",
+              "standardLaborHoursPerUnit": 3.2,
+              "laborConditioningFactor": 1.15,
+              "laborConditioningNotes": "Anclaje a ménsulas ocultas o apoyo sobre mueble y sellado perimetral antihongos.",
+              "requiredEquipmentNotes": "Nivel, taladro, sellador neutro",
+              "officialHoursPerUnit": 1.76,
+              "helperHoursPerUnit": 1.44,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R09",
+      "name": "EQUIPAMIENTO FIJO A MEDIDA (CARPINTERÍA DE OBRA)",
+      "sortOrder": 9,
+      "subChapters": [
+        {
+          "code": "R09.01",
+          "name": "Amoblamientos a Medida",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R09.01.001",
+              "name": "Amoblamiento de cocina a medida (bajo mesada, alacenas y columnas de hornos)",
+              "unitOfMeasure": "m",
+              "laborTrade": "MOBILIARIO_EQUIPAMIENTO",
+              "crewComposition": "1 Oficial Carpintero Instalador + 1 Ayudante",
+              "standardLaborHoursPerUnit": 4.5,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Plantillado post-revoques/pisos; nivelación láser, herrajes cierre suave e integración de electrodomésticos.",
+              "requiredEquipmentNotes": "Nivel láser, sierra inmersión, atornilladora, ventosas",
+              "officialHoursPerUnit": 2.475,
+              "helperHoursPerUnit": 2.025,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R09.01.002",
+              "name": "Isla / desayunador de cocina a medida con cajoneras y espacio de banquetas",
+              "unitOfMeasure": "m",
+              "laborTrade": "MOBILIARIO_EQUIPAMIENTO",
+              "crewComposition": "1 Oficial Carpintero Instalador + 1 Ayudante",
+              "standardLaborHoursPerUnit": 4.2,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Coordinación de pases eléctricos y sanitarios desde piso antes de fijar zócalo.",
+              "requiredEquipmentNotes": "Nivel láser, atornilladora",
+              "officialHoursPerUnit": 2.31,
+              "helperHoursPerUnit": 1.89,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R09.01.003",
+              "name": "Vestidor abierto o placard de piso a techo a medida con iluminación integrada",
+              "unitOfMeasure": "m2",
+              "laborTrade": "MOBILIARIO_EQUIPAMIENTO",
+              "crewComposition": "1 Oficial Carpintero Instalador + 1 Ayudante",
+              "standardLaborHoursPerUnit": 3.1,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Ajuste con tapajuntas perimetrales a paredes/cielorrasos y conexión de perfiles LED.",
+              "requiredEquipmentNotes": "Nivel láser, sierra inmersión, atornilladora",
+              "officialHoursPerUnit": 1.705,
+              "helperHoursPerUnit": 1.395,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R09.01.004",
+              "name": "Mueble vanitory a medida (suspendido o apoyado) en madera/laqueado/melamina RH",
+              "unitOfMeasure": "u",
+              "laborTrade": "MOBILIARIO_EQUIPAMIENTO",
+              "crewComposition": "1 Oficial Carpintero Instalador + 1 Ayudante",
+              "standardLaborHoursPerUnit": 4.0,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Calado preciso para sifón/cañerías y fijación a muros con tarugos químicos si es suspendido.",
+              "requiredEquipmentNotes": "Rotomartillo, nivel láser, atornilladora",
+              "officialHoursPerUnit": 2.2,
+              "helperHoursPerUnit": 1.8,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R09.01.005",
+              "name": "Mueble de TV, rack y biblioteca a medida con paneles ocultacables",
+              "unitOfMeasure": "m2",
+              "laborTrade": "MOBILIARIO_EQUIPAMIENTO",
+              "crewComposition": "1 Oficial Carpintero Instalador + 1 Ayudante",
+              "standardLaborHoursPerUnit": 2.9,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Verificación de pases HDMI/energía y refuerzos en tabiques de yeso.",
+              "requiredEquipmentNotes": "Nivel láser, atornilladora, sierra",
+              "officialHoursPerUnit": 1.595,
+              "helperHoursPerUnit": 1.305,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R09.01.006",
+              "name": "Escritorio / puesto de home office a medida con pasacables y estantería",
+              "unitOfMeasure": "m",
+              "laborTrade": "MOBILIARIO_EQUIPAMIENTO",
+              "crewComposition": "1 Oficial Carpintero Instalador + 1 Ayudante",
+              "standardLaborHoursPerUnit": 3.2,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Nivelación exacta y fijación oculta a muros.",
+              "requiredEquipmentNotes": "Nivel láser, atornilladora",
+              "officialHoursPerUnit": 1.76,
+              "helperHoursPerUnit": 1.44,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R09.01.007",
+              "name": "Equipamiento de lavadero (mueble de guardado, torre lavado y mesada)",
+              "unitOfMeasure": "m",
+              "laborTrade": "MOBILIARIO_EQUIPAMIENTO",
+              "crewComposition": "1 Oficial Carpintero Instalador + 1 Ayudante",
+              "standardLaborHoursPerUnit": 3.4,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Respetar ventilación y acceso a llaves de paso y desagües de lavarropas.",
+              "requiredEquipmentNotes": "Nivel láser, atornilladora",
+              "officialHoursPerUnit": 1.87,
+              "helperHoursPerUnit": 1.53,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R10",
+      "name": "EQUIPAMIENTO MÓVIL, CORTINAS Y TEXTILES",
+      "sortOrder": 10,
+      "subChapters": [
+        {
+          "code": "R10.01",
+          "name": "Cortinería y Tapicería",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R10.01.001",
+              "name": "Cortinas roller screen / blackout manuales (medición y colocación)",
+              "unitOfMeasure": "m2",
+              "laborTrade": "MOBILIARIO_EQUIPAMIENTO",
+              "crewComposition": "1 Oficial Instalador",
+              "standardLaborHoursPerUnit": 0.75,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Fijación a taparrollo o techo con nivelación exacta y verificación de caída libre.",
+              "requiredEquipmentNotes": "Nivel láser, taladro, escalera",
+              "officialHoursPerUnit": 0.75,
+              "helperHoursPerUnit": 0.0,
+              "defaultOfficials": 1,
+              "defaultHelpers": 0,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R10.01.002",
+              "name": "Cortinas roller o rieles motorizados integrables a domótica",
+              "unitOfMeasure": "m2",
+              "laborTrade": "MOBILIARIO_EQUIPAMIENTO",
+              "crewComposition": "1 Oficial Instalador + 1 Electricista",
+              "standardLaborHoursPerUnit": 1.25,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Requiere punto eléctrico en taparrollo y programación de finales de carrera.",
+              "requiredEquipmentNotes": "Nivel láser, taladro, escalera, control programación",
+              "officialHoursPerUnit": 1.25,
+              "helperHoursPerUnit": 0.0,
+              "defaultOfficials": 2,
+              "defaultHelpers": 0,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R10.01.003",
+              "name": "Cortinas textiles confeccionadas (gasa/lino/blackout) con riel oculto",
+              "unitOfMeasure": "m2",
+              "laborTrade": "MOBILIARIO_EQUIPAMIENTO",
+              "crewComposition": "1 Oficial Instalador",
+              "standardLaborHoursPerUnit": 0.85,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Planchado a vapor en sitio y ajuste final de altura respecto a piso terminado.",
+              "requiredEquipmentNotes": "Escalera, taladro, vaporizador vertical",
+              "officialHoursPerUnit": 0.85,
+              "helperHoursPerUnit": 0.0,
+              "defaultOfficials": 1,
+              "defaultHelpers": 0,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R10.01.004",
+              "name": "Respaldo de cama tapizado / entelado de paneles acústicos en obra",
+              "unitOfMeasure": "m2",
+              "laborTrade": "MOBILIARIO_EQUIPAMIENTO",
+              "crewComposition": "1 Oficial Tapicero Instalador + 1 Ayudante",
+              "standardLaborHoursPerUnit": 1.8,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Recorte limpio para llaves de luz/veladores integrados.",
+              "requiredEquipmentNotes": "Nivel láser, atornilladora, guantes limpios",
+              "officialHoursPerUnit": 0.99,
+              "helperHoursPerUnit": 0.81,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 3,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            }
+          ]
+        },
+        {
+          "code": "R10.02",
+          "name": "Mobiliario Suelto y Decoración",
+          "sortOrder": 2,
+          "items": [
+            {
+              "code": "R10.02.001",
+              "name": "Recepción, armado y posicionamiento de mobiliario suelto (sofás, mesas, sillas, camas)",
+              "unitOfMeasure": "gl",
+              "laborTrade": "MOBILIARIO_EQUIPAMIENTO",
+              "crewComposition": "2 Operarios Logística/Montaje",
+              "standardLaborHoursPerUnit": 12.0,
+              "laborConditioningFactor": 1.05,
+              "laborConditioningNotes": "Coordinación de ascensor/montacargas, desembalaje cuidadoso y retiro de cartones.",
+              "requiredEquipmentNotes": "Herramientas de armado, fajas, protectores",
+              "officialHoursPerUnit": 6.6,
+              "helperHoursPerUnit": 5.4,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R10.02.002",
+              "name": "Colocación de alfombras, obras de arte, objetos y styling final",
+              "unitOfMeasure": "gl",
+              "laborTrade": "MOBILIARIO_EQUIPAMIENTO",
+              "crewComposition": "1 Diseñador / Oficial + 1 Ayudante",
+              "standardLaborHoursPerUnit": 6.0,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Fijación nivelada de cuadros y verificación final de escena lumínica.",
+              "requiredEquipmentNotes": "Nivel láser, taladro, detector de cañerías",
+              "officialHoursPerUnit": 3.3,
+              "helperHoursPerUnit": 2.7,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R11",
+      "name": "PINTURA FINA Y TERMINACIONES",
+      "sortOrder": 11,
+      "subChapters": [
+        {
+          "code": "R11.01",
+          "name": "Acabados Pictóricos de Alta Exigencia",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R11.01.001",
+              "name": "Enduido plástico completo, lijado con luz rasante y pintura látex lavable/mate interior",
+              "unitOfMeasure": "m2",
+              "laborTrade": "PINTURA",
+              "crewComposition": "1 Oficial Pintor Fino + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.85,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Exigencia estética alta en uniones de zócalos, buñas y molduras.",
+              "requiredEquipmentNotes": "Lijadora jirafa con aspiración, rodillos microfibra, cintas finas",
+              "officialHoursPerUnit": 0.425,
+              "helperHoursPerUnit": 0.425,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 2,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R11.01.002",
+              "name": "Pintura de cielorrasos blanco mate antirreflejo (sellador + 2/3 manos)",
+              "unitOfMeasure": "m2",
+              "laborTrade": "PINTURA",
+              "crewComposition": "1 Oficial Pintor Fino + 1 Ayudante",
+              "standardLaborHoursPerUnit": 0.65,
+              "laborConditioningFactor": 1.1,
+              "laborConditioningNotes": "Aplicación continua húmedo sobre húmedo para evitar marcas bajo luz rasante.",
+              "requiredEquipmentNotes": "Andamio liviano, rodillos especiales, reflector",
+              "officialHoursPerUnit": 0.325,
+              "helperHoursPerUnit": 0.325,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 2,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R11.01.003",
+              "name": "Laqueado / esmaltado poliuretánico de aberturas, marcos y molduras",
+              "unitOfMeasure": "m2",
+              "laborTrade": "PINTURA",
+              "crewComposition": "1 Oficial Pintor Fino",
+              "standardLaborHoursPerUnit": 1.25,
+              "laborConditioningFactor": 1.15,
+              "laborConditioningNotes": "Enmascarado completo, lijado fino entre manos y terminación satinada sin chorreaduras.",
+              "requiredEquipmentNotes": "Pistola HVLP/rodillo flocado, lijas finas, EPP",
+              "officialHoursPerUnit": 1.25,
+              "helperHoursPerUnit": 0.0,
+              "defaultOfficials": 1,
+              "defaultHelpers": 0,
+              "recommendedMaxCrews": 4,
+              "technicalLagDays": 2,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "R12",
+      "name": "LIMPIEZA FINA Y ENTREGA LLAVE EN MANO",
+      "sortOrder": 12,
+      "subChapters": [
+        {
+          "code": "R12.01",
+          "name": "Cierre de Interiorismo",
+          "sortOrder": 1,
+          "items": [
+            {
+              "code": "R12.01.001",
+              "name": "Retiro de protecciones, limpieza fina de entrega (vidrios, muebles, herrajes, pisos)",
+              "unitOfMeasure": "gl",
+              "laborTrade": "LIMPIEZA_VARIOS",
+              "crewComposition": "2 Operarios Limpieza Fina",
+              "standardLaborHoursPerUnit": 16.0,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Productos neutros no abrasivos aptos para cuarzo, laqueados, acero y madera.",
+              "requiredEquipmentNotes": "Aspiradora HEPA, paños microfibra, limpiavidrios",
+              "officialHoursPerUnit": 8.0,
+              "helperHoursPerUnit": 8.0,
+              "defaultOfficials": 1,
+              "defaultHelpers": 1,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            },
+            {
+              "code": "R12.01.002",
+              "name": "Punch-list final, regulación de puertas/cajones y retoques de pintura",
+              "unitOfMeasure": "gl",
+              "laborTrade": "MOBILIARIO_EQUIPAMIENTO",
+              "crewComposition": "1 Oficial Múltiple + 1 Pintor",
+              "standardLaborHoursPerUnit": 8.0,
+              "laborConditioningFactor": 1.0,
+              "laborConditioningNotes": "Revisión exhaustiva ambiente por ambiente previo a entrega al comitente.",
+              "requiredEquipmentNotes": "Herramientas de ajuste, kit retoque pintura",
+              "officialHoursPerUnit": 8.0,
+              "helperHoursPerUnit": 0.0,
+              "defaultOfficials": 2,
+              "defaultHelpers": 0,
+              "recommendedMaxCrews": 2,
+              "technicalLagDays": 0,
+              "productivitySourceReference": "Manuales Técnicos Durlock-Knauf (Q3-Q4) / CYPE Argentina Rehabilitación e Interiores / Gremios UOCRA",
+              "defaultItemPredecessors": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "schedulingDefaults": {
+    "workdayHours": 8.0,
+    "includeSaturdays": false,
+    "roundingPolicy": "CEILING_WHOLE_WORKING_DAY",
+    "allowHalfDays": false,
+    "laborFormula": "BOTTLENECK_MAX_OFFICIAL_HELPER"
+  },
+  "chapterDependencies": [
+    {
+      "chapterCode": "R02",
+      "predecessorChapterCode": "R01",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Protecciones de consorcio y demoliciones menores listas antes de obra seca."
+    },
+    {
+      "chapterCode": "R05",
+      "predecessorChapterCode": "R01",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Retiros concluidos para iniciar adecuación de instalaciones."
+    },
+    {
+      "chapterCode": "R05",
+      "predecessorChapterCode": "R02",
+      "dependencyType": "SS",
+      "lagDays": 1,
+      "reason": "Tendido eléctrico, domótica y A.A. coordinado dentro de tabiques/cielorrasos antes de cerrar placas."
+    },
+    {
+      "chapterCode": "R03",
+      "predecessorChapterCode": "R02",
+      "dependencyType": "FS",
+      "lagDays": 2,
+      "reason": "Secado de obra seca previo a revestimientos decorativos y porcelanatos."
+    },
+    {
+      "chapterCode": "R03",
+      "predecessorChapterCode": "R05",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Instalaciones probadas antes de aplicar microcemento o porcelanato gran formato."
+    },
+    {
+      "chapterCode": "R04",
+      "predecessorChapterCode": "R02",
+      "dependencyType": "FS",
+      "lagDays": 2,
+      "reason": "Cielorrasos y tabiques terminados para proteger pisos nuevos."
+    },
+    {
+      "chapterCode": "R04",
+      "predecessorChapterCode": "R03",
+      "dependencyType": "FS",
+      "lagDays": 1,
+      "reason": "Revestimientos húmedos de pared listos antes de pisos y zócalos."
+    },
+    {
+      "chapterCode": "R07",
+      "predecessorChapterCode": "R03",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Revestimientos terminados para medición definitiva de mamparas y espejos."
+    },
+    {
+      "chapterCode": "R07",
+      "predecessorChapterCode": "R04",
+      "dependencyType": "FS",
+      "lagDays": 2,
+      "reason": "Pisos terminados para ajuste milimétrico de puertas filomuro y divisores."
+    },
+    {
+      "chapterCode": "R09",
+      "predecessorChapterCode": "R04",
+      "dependencyType": "FS",
+      "lagDays": 2,
+      "reason": "Pisos nivelados y secos para instalación de cocinas y vestidores."
+    },
+    {
+      "chapterCode": "R09",
+      "predecessorChapterCode": "R05",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Puntos eléctricos y sanitarios definitivos para montaje de muebles."
+    },
+    {
+      "chapterCode": "R09",
+      "predecessorChapterCode": "R07",
+      "dependencyType": "SS",
+      "lagDays": 1,
+      "reason": "Coordinación de carpintería interior con amoblamientos fijos."
+    },
+    {
+      "chapterCode": "R08",
+      "predecessorChapterCode": "R09",
+      "dependencyType": "FS",
+      "lagDays": 2,
+      "reason": "Plantillado láser y montaje de mesadas obligatorio sobre muebles instalados."
+    },
+    {
+      "chapterCode": "R11",
+      "predecessorChapterCode": "R02",
+      "dependencyType": "FS",
+      "lagDays": 3,
+      "reason": "Secado completo de masilla Q4 antes de pintura fina."
+    },
+    {
+      "chapterCode": "R11",
+      "predecessorChapterCode": "R04",
+      "dependencyType": "FS",
+      "lagDays": 2,
+      "reason": "Zócalos colocados antes de terminación de pintura."
+    },
+    {
+      "chapterCode": "R11",
+      "predecessorChapterCode": "R07",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Marcos y puertas instalados para laqueado y recorte fino."
+    },
+    {
+      "chapterCode": "R11",
+      "predecessorChapterCode": "R08",
+      "dependencyType": "FS",
+      "lagDays": 1,
+      "reason": "Mesadas colocadas y selladas previo a mano final de pintura."
+    },
+    {
+      "chapterCode": "R06",
+      "predecessorChapterCode": "R05",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Circuitos y fuentes probados."
+    },
+    {
+      "chapterCode": "R06",
+      "predecessorChapterCode": "R11",
+      "dependencyType": "FS",
+      "lagDays": 1,
+      "reason": "Colocación de luminarias arquitectónicas y colgantes sobre pintura terminada."
+    },
+    {
+      "chapterCode": "R10",
+      "predecessorChapterCode": "R11",
+      "dependencyType": "FS",
+      "lagDays": 2,
+      "reason": "Secado completo de pintura antes de cortinas, textiles y mobiliario suelto."
+    },
+    {
+      "chapterCode": "R10",
+      "predecessorChapterCode": "R06",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Iluminación terminada para evitar polvo/escaleras sobre tapicería."
+    },
+    {
+      "chapterCode": "R12",
+      "predecessorChapterCode": "R06",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Iluminación completa antes de limpieza de entrega."
+    },
+    {
+      "chapterCode": "R12",
+      "predecessorChapterCode": "R08",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Mesadas terminadas antes de limpieza fina."
+    },
+    {
+      "chapterCode": "R12",
+      "predecessorChapterCode": "R10",
+      "dependencyType": "FS",
+      "lagDays": 0,
+      "reason": "Equipamiento móvil instalado previo a limpieza y punch-list final."
+    }
+  ]
+}
